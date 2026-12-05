@@ -1,11 +1,9 @@
 import type { SchemaContext, reference as Reference } from 'astro:content';
 import { z } from 'astro/zod';
 import { supplementalMedia } from './media.ts';
+import { serviceCategories } from '../data/labels.ts';
 
-const category = z.enum([
-  'pembangunan-rumah', 'desain-3d', 'sumur-bor',
-  'atap-spandek-baja-ringan', 'pemasaran-properti',
-]);
+const category = z.enum(serviceCategories);
 
 const common = {
   slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),

@@ -5,7 +5,7 @@
 1. Dari folder project jalankan `npm ci` saat instalasi pertama, lalu `npm run dev`. Buka `http://localhost:4321/admin` di Chrome atau Edge **desktop**. Sesuaikan port bila terminal menampilkan alamat berbeda.
 2. Pilih **Work with Local Repository**, pilih folder **Landas-Creative** yang berisi `package.json`, lalu izinkan akses baca dan tulis pada folder itu. Komputer ini sudah memiliki repository Git lokal. Pada salinan yang kehilangan folder tersembunyi `.git`, jalankan `git init` satu kali. Akses lokal mengikuti akun komputer dan izin folder dari browser.
 3. Di **Halaman dan data bisnis**, buka **Identitas, kontak dan SEO** untuk memperbarui WhatsApp, email, alamat, wilayah layanan, media sosial, domain, deskripsi pencarian, atau logo resmi. Nama dan tagline mengikuti identitas dalam DESIGN. Biarkan nomor yang menunggu verifikasi dalam keadaan nonaktif. Saat mengganti nomor aktif, periksa kembali persetujuan aktivasi untuk nomor pengganti.
-4. Gunakan **Beranda dan footer**, **Katalog, profil, privasi dan 404**, atau **Halaman kontak, kemitraan dan formulir** untuk menyunting teks. Buka bagian yang diinginkan, ubah kolomnya, lalu klik **Save**. Kolom opsional yang dikosongkan dapat dihapus oleh CMS dari JSON. Website menampilkan kondisi kosong yang sesuai.
+4. Gunakan **Beranda dan footer**, **Katalog, profil, privasi dan 404**, **Halaman kontak, kemitraan dan formulir**, atau **Profil dan karya anggota tim** untuk menyunting teks. Buka bagian yang diinginkan, ubah kolomnya, lalu klik **Save**. Kolom opsional yang dikosongkan dapat dihapus oleh CMS dari JSON. Website menampilkan kondisi kosong yang sesuai.
 5. Di **Layanan**, **Properti**, atau **Portofolio proyek**, buka entri untuk mengubahnya, atau pilih **New**. Entri baru berawal sebagai `draft`. Pertahankan ID dan tautan lama saat memperbarui. Untuk menarik entri dari tampilan publik, ubah ke `draft`, lalu build dan unggah versi baru. Sebelum menghapus permanen, periksa rujukan layanan dan proyek.
 6. Gunakan pemilih gambar pada sampul, galeri, hero, atau denah untuk mengunggah aset. Isi deskripsi aksesibel, jenis gambar, keterangan, dan izin. Periksa kembali urutan gambar karena gambar pertama dipakai sebagai sampul katalog. Keterangan wajib untuk dokumentasi proyek terbit. Simpan hanya media dan lokasi yang pemiliknya izinkan.
 7. Tinjau perubahan di tab website. Daftar dan detail publik mengikuti status `published`. Simpan entri sebagai draft selama data belum lengkap. Jalankan `npm run check`, `npm test`, dan `npm run build` sebelum upload manual. Jika menggunakan CMS daring, lihat pengaturan branch dan deploy pada panduan berikut. [Panduan deployment dan login CMS](DEPLOYMENT_GUIDE.md#akses-editor-setelah-mvp)
@@ -17,14 +17,16 @@ CMS menulis berkas yang sama dengan alur penyuntingan manual di bawah. Definisi 
 | Isi yang ingin diubah | Berkas | Catatan |
 | --- | --- | --- |
 | Nama, tagline, logo, kontak, wilayah, media sosial, domain | `src/data/site.json` | Isi hanya data yang sudah disetujui. Nomor referensi masih `whatsappConfirmed: false`. |
-| Seluruh copy beranda | `src/data/home.json` | Hero, pengantar, tiga komitmen, judul section, lima langkah, kemitraan, CTA, pesan kosong, deskripsi footer. |
+| Seluruh copy beranda | `src/data/home.json` | Hero, pengantar, arah kerja, judul section, lima langkah ringkas, kemitraan, CTA, pesan kosong, deskripsi footer. |
 | Copy katalog, profil Tentang, dan pesan detail | `src/data/pages.json` | Pengantar/empty state tiga katalog, profil, visi/misi opsional, dan catatan biaya/kontak. |
 | Copy kontak, kemitraan, ketentuan opsional, dan penjelasan form | `src/data/contact.json` | `partnership.terms` tetap null sampai teks resmi disetujui. Validasi di `contact.ts`. |
+| Profil, keahlian, dan karya pribadi anggota tim | `src/data/team.json` | Edit lewat **Profil dan karya anggota tim**. Opsi **Tampilkan profil** mengatur visibilitas di halaman Tentang. Tambahkan foto setelah izin diperoleh. |
 | Foto hero dan status izin | `hero.media` dalam `src/data/home.json` | Aset lokal dan izin wajib; foto tidak disetujui tidak ditampilkan. |
-| Layanan | `src/content/services/*.md` | Lima berkas awal tetap **draft**. ID berasal dari nama berkas. |
+| Layanan | `src/content/services/*.md` | Enam entri termasuk Website & Aplikasi saat ini berstatus **draft**. ID berasal dari nama berkas. |
 | Properti | `src/content/properties.json` | Masih `[]`; setiap objek nyata nantinya mempunyai `id` dan `slug` unik. |
 | Proyek/portofolio | `src/content/projects.json` | Masih `[]`; bukan salinan brosur yang belum diverifikasi. |
-| Foto/aset produksi | `src/assets/` | Logo: `brand/logo.jpeg`. Foto asli dapat diletakkan pada subfolder `photos/`. |
+| Foto/aset produksi | `src/assets/` | Logo proposal di `brand/logo-lnds.png`. Unggahan gambar berizin disimpan di `photos/`. |
+| Ilustrasi proposal untuk ditinjau | `references/proposal/` | Empat ilustrasi disimpan di luar build. Unggah yang sudah diizinkan melalui pemilih gambar di CMS. |
 | Rute navigasi | `src/data/navigation.ts`, Header/Footer, halaman beranda | Katalog/Tentang menuju rute masing-masing; konsultasi `/kontak`, kemitraan `/kemitraan`, privasi `/privasi`. |
 | Bentuk data yang diterima | `src/schemas/content.ts`, `src/content.config.ts`, `src/data/home.ts`, `src/data/site.ts` | Schema memvalidasi saat check/build; schema konten yang sama juga dipakai unit test. |
 | Data DEMO khusus development | `src/dev/fixtures.ts`, `src/dev/detail-fixtures.ts`, `src/dev/search-fixtures.ts` | Jangan salin ke koleksi/data produksi. Harga sintetis hanya untuk memeriksa filter/pengurutan. |
@@ -34,7 +36,7 @@ CMS menulis berkas yang sama dengan alur penyuntingan manual di bawah. Definisi 
 
 1. Buka `src/data/home.json` dan ubah nilai teks yang sesuai. Pertahankan tanda kutip, koma, serta struktur JSON. Jangan memasukkan tag HTML; teks dirender sebagai teks biasa.
 2. `hero.title` adalah frasa navy, `hero.accent` frasa teal. Usahakan panjang serupa agar hierarki tetap nyaman pada HP.
-3. `introduction.commitments` berisi tepat tiga komitmen sesuai DESIGN. Ini arah kerja perusahaan, bukan sertifikasi atau klaim hasil yang telah diukur.
+3. `introduction.commitments` menampung tiga sampai empat butir. Versi proposal memakai empat butir, yaitu perencanaan, lingkup tertulis, komunikasi progres, serta mutu dan keselamatan.
 4. `workflow.steps` berisi tepat lima langkah sesuai DESIGN. Ubah penjelasan hanya bila prosesnya benar; jangan menjanjikan waktu, biaya, atau garansi yang belum disetujui.
 5. `availability` menyimpan pesan singkat bagi pengunjung ketika kontak/katalog belum tersedia. Pesan ini berbeda dari checklist kelengkapan internal.
 6. Label tombol dapat diubah melalui JSON. Tujuannya tetap ditentukan dalam template beranda. Jangan mengklaim pengiriman pesan atau aktivasi kontak yang belum dikonfirmasi.
@@ -47,12 +49,16 @@ Tombol utama hero dan CTA penutup membuka `/kontak#pesan`. Tombol Jelajahi Prope
 - Nomor pada PRD adalah referensi **belum dikonfirmasi**, bukan kontak final. Pertahankan `whatsappConfirmed: false` sampai pengguna mengonfirmasi nomor serta meminta aktivasi. Format nantinya internasional tanpa `+` atau spasi, diawali `62`.
 - Tahap 4 menyediakan `src/utils/whatsapp.ts` dan `MessageForm.astro`. Hanya `verifiedWhatsappNumber` diteruskan ke browser. Bila belum dikonfirmasi, nomor referensi tidak dimasukkan ke HTML/JS produksi dan tombol **Lanjut ke WhatsApp** disabled dengan penjelasan; **Pratinjau Pesan** tetap dapat dipakai. Setelah pemilik mengonfirmasi nomor dan menginstruksikan aktivasi, perbarui nomor/flag, check/build ulang, lalu uji alih ke WhatsApp secara manual pada HP/desktop. Belum ada pengujian alih eksternal pada tahap ini.
 - `email`, `publicAddress`, `serviceAreas`, dan `socialLinks` yang diisi dapat muncul di footer. Karena itu isi hanya setelah disetujui pemilik. Pertahankan `null`/`[]` bila belum tersedia. Tautan sosial harus HTTPS.
-- `site.logo` adalah path aset lokal, saat ini `src/assets/brand/logo.jpeg`. Mengganti path akan memperbarui logo footer. Jangan menggambar ulang logo LNDS. Header sementara memakai teks nama perusahaan karena JPEG lengkap tidak cocok diperkecil; logo transparan/SVG resmi masih dibutuhkan.
-- Jangan aktifkan indexing hanya karena domain diisi. Tahap 5 sudah menyiapkan SEO yang mengikuti konfigurasi sama; persetujuan bisnis/peluncuran tetap diperlukan. Website belum dipublikasikan.
+- `site.logo` adalah path aset lokal `src/assets/brand/logo-lnds.png`, PNG transparan dari proposal. Ubah melalui **Identitas, kontak dan SEO** untuk memperbarui logo yang digunakan halaman Tentang dan footer.
+- Atur pengindeksan melalui **Identitas, kontak dan SEO** setelah domain resmi ditetapkan dan pemilik menyetujui pengindeksan.
 
 ## Mengganti ilustrasi hero dengan foto asli
 
 Saat ini hero memakai SVG konseptual buatan lokal. Label **Ilustrasi** dan “Bukan dokumentasi proyek” terlihat; gambar tersebut tidak menjadi bukti pekerjaan.
+
+Empat ilustrasi proposal disimpan dalam `references/proposal/`. Setelah izin diperoleh, unggah melalui kolom gambar hero atau sampul layanan, pilih jenis **Ilustrasi**, isi deskripsi dan keterangan, lalu tandai **Izin penggunaan gambar sudah dikonfirmasi**. `proposal-desain-rumah.jpeg` sesuai untuk hero, Pembangunan Rumah, atau Desain 3D. Tiga ilustrasi lainnya masing-masing untuk Sumur Bor, Atap Spandek, dan Pemasaran Properti.
+
+Harga referensi sumur bor, atap, dan desain 3D tersimpan pada draft layanan. Isi **Harga terkonfirmasi** setelah pemilik menyetujui nominal dan cakupannya. Untuk menerbitkan layanan tanpa harga, kosongkan harga awal.
 
 1. Pilih foto asli dengan izin pemilik dan konteks yang benar. Jangan memakai foto brosur untuk mengklaim proyek Landas Creative tanpa konfirmasi.
 2. Letakkan foto yang sudah diperkecil/dioptimasi di `src/assets/photos/`. Nama berkas gunakan huruf kecil dan tanda hubung. Jangan menaruh dokumen tanah, identitas pemilik, atau foto sensitif dalam repo.
@@ -201,7 +207,7 @@ Perubahan lokal tidak otomatis menjadi website live. Deployment tetap memerlukan
 
 - [ ] Logo transparan/SVG resmi untuk header.
 - [ ] Foto hero asli berizin, alt, caption, dan jenis media.
-- [ ] Cakupan/pengecualian/proses, gambar berizin, serta instruksi publikasi lima layanan.
+- [ ] Gambar berizin, konfirmasi harga, dan instruksi publikasi untuk enam layanan. Cakupan dan proses dari proposal telah dimasukkan ke draft.
 - [ ] Konfirmasi nomor WhatsApp dan kanal kontak lain.
 - [ ] Alamat/area layanan serta domain yang disetujui.
 - [ ] Harga dan syarat paket yang boleh ditampilkan; jangan menganggap harga brosur final.

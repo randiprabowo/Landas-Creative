@@ -2,7 +2,7 @@
   "services": {
     "eyebrow": "Layanan Landas Creative",
     "title": "Rencanakan pekerjaan sesuai kebutuhan Anda.",
-    "description": "Kenali lingkup, proses, dan informasi biaya layanan sebelum menentukan langkah berikutnya.",
+    "description": "Kenali layanan pembangunan rumah, sumur bor, atap baja ringan, desain 3D, pemasaran properti, serta website dan aplikasi.",
     "emptyTitle": "Informasi layanan sedang disiapkan.",
     "emptyDescription": "Rincian layanan akan ditampilkan setelah siap dibagikan. Sambil menunggu, kenali alur kerja untuk menyiapkan kebutuhan Anda.",
     "actionLabel": "Kenali Cara Kerja",
@@ -29,12 +29,17 @@
   "about": {
     "eyebrow": "Tentang Landas Creative",
     "title": "Foundations & Growth.",
-    "description": "Landas Creative menghubungkan kebutuhan perencanaan, pembangunan, infrastruktur air, dan pemasaran properti melalui proses yang terarah.",
-    "profileTitle": "Dari kebutuhan, menjadi rencana yang jelas.",
-    "profile": "Lingkup layanan meliputi pembangunan rumah pribadi, komersial dan subsidi, desain 3D rumah, sumur bor, atap spandek dan baja ringan, serta pemasaran properti.",
-    "vision": null,
-    "mission": [],
-    "commitmentTitle": "Komitmen dalam setiap langkah."
+    "description": "Landas Creative membantu klien merencanakan dan mengelola pekerjaan konstruksi, properti, serta pengembangan website dan aplikasi.",
+    "profileTitle": "Fondasi yang kuat untuk bertumbuh",
+    "profile": "Landas Creative adalah penyedia layanan konstruksi dan properti yang membantu klien memahami kebutuhan, tahapan pekerjaan, dan rencana pelaksanaan. Tim juga melayani pembuatan website dan aplikasi sesuai kebutuhan serta anggaran.",
+    "vision": "Menjadi mitra konstruksi dan properti yang terpercaya melalui layanan yang terencana, transparan, dan berorientasi pada kebutuhan klien.",
+    "mission": [
+      "Membantu klien mengambil keputusan berdasarkan kebutuhan dan anggaran.",
+      "Menyusun alur pekerjaan yang mudah dipahami dan dapat dievaluasi.",
+      "Menghubungkan kebutuhan konstruksi dengan solusi properti yang sesuai.",
+      "Mendorong hasil kerja yang rapi, fungsional, dan bertanggung jawab."
+    ],
+    "commitmentTitle": "Arah kerja Landas Creative"
   },
   "privacy": {
     "eyebrow": "Privasi",
@@ -78,7 +83,7 @@
     "actionLabel": "Kembali ke Beranda"
   },
   "detail": {
-    "costNote": "Biaya akhir menyesuaikan ukuran, spesifikasi, kondisi lokasi, dan lingkup pekerjaan.",
+    "costNote": "Biaya akhir menyesuaikan ukuran, spesifikasi, kondisi lokasi, dan lingkup pekerjaan. Penawaran final dituangkan secara tertulis.",
     "contactNotice": "Kontak konsultasi sedang disiapkan. Informasi kontak resmi akan ditampilkan setelah tersedia.",
     "contactActionLabel": "Siapkan Pertanyaan",
     "contactHref": "/kontak#pesan"

@@ -1,6 +1,18 @@
 # Rencana implementasi — Landas Creative
 
-Checkpoint terbaru **23 November 2026**. Situs publik berjalan di Cloudflare Workers menurut konfirmasi pemilik. Backend CMS GitHub telah disiapkan dan diuji lokal.
+Checkpoint terbaru **6 Desember 2026**. Pembaruan proposal terpasang dan diuji di workspace. Versi pembaruan menunggu deployment manual oleh pemilik.
+
+## Pembaruan konten dari proposal 6 Desember 2026
+
+- [x] Telaah [dokumen HTML pemilik](<Update terbaru dari Landas Creative.html>) sebagai sumber konten. Ringkas profil, visi/misi, arah kerja, proses pembangunan, dan persiapan konsultasi ke data website. Pertahankan PRD dan DESIGN sebagai acuan awal.
+- [x] Lengkapi lingkup dan prosedur enam layanan melalui CMS, termasuk kategori baru **Website & Aplikasi** pada formulir konsultasi. Simpan prosedur pembangunan sepuluh langkah di detail draft dan ringkasan lima langkah di beranda.
+- [x] Tampilkan empat profil tim di halaman Tentang, dengan label **Contoh pekerjaan pribadi** untuk karya setiap anggota. Sediakan pengaturan visibilitas, foto, pengalaman, keahlian, dan karya di **Halaman dan data bisnis → Profil dan karya anggota tim**.
+- [x] Gunakan logo LNDS transparan dari proposal. Arsipkan empat ilustrasi kandidat di `references/proposal/` untuk ditinjau sebelum diunggah melalui CMS.
+- [x] Lulus pemeriksaan tipe pada 88 berkas, 40 tes dan build 9 halaman. Audit HTTP memeriksa 173 tautan, 10 aset dan 14 rute tersembunyi. Hasil build bebas dari berkas HTML proposal, ilustrasi referensi, dan nomor serta harga yang belum disetujui. [Audit build](verification/proposal-2026-12/build-audit.json)
+- [x] Uji simpan CMS pada salinan data lokal dan uji penggunaan keyboard pada profil di lebar 360, 768, dan 1440 px. Regresi browser mencakup 22 kelompok interaksi, 45 kombinasi halaman/viewport, dan 32 audit axe dengan nol pelanggaran. [Audit CMS](verification/proposal-2026-12/cms-audit.json) · [Audit browser](verification/proposal-2026-12/browser-audit.json)
+- [ ] Pemilik mengonfirmasi publikasi enam draft layanan, izin ilustrasi atau gambar pengganti, harga tiga layanan, dan aktivasi WhatsApp.
+- [ ] Lengkapi listing properti, proyek perusahaan, email, alamat, wilayah layanan, akun sosial resmi, ketentuan kemitraan, serta video dan model 3D bila tersedia. [Panduan pengelolaan konten](CONTENT_GUIDE.md)
+- [ ] Pemilik meninjau build dan menjalankan deployment manual untuk versi ini.
 
 ## Akses CMS daring
 
@@ -60,8 +72,8 @@ Data draft tidak boleh menjadi penawaran publik. Properti dan proyek tetap koson
 
 - [ ] Nomor WhatsApp: `087851996059` / `6287851996059` dari PRD **belum terkonfirmasi**. Simpan dengan penanda verifikasi false; jangan membuat tautan WhatsApp aktif.
 - [ ] Domain final, alamat publik, wilayah layanan, email, dan media sosial resmi.
-- [ ] Logo transparan/SVG resmi untuk header final; lisensi/aset font Plus Jakarta Sans. Sementara gunakan nama perusahaan sebagai teks header, logo asli utuh pada area identitas, dan system font sesuai opsi DESIGN.
-- [ ] Cakupan, pengecualian, proses, serta persetujuan publikasi lima layanan. Pembangunan mencakup rumah pribadi, komersial, dan subsidi sesuai FR-02.
+- [ ] Lisensi/aset font Plus Jakarta Sans. Gunakan system font sesuai opsi DESIGN sampai aset tersedia. Identitas memakai nama perusahaan sebagai teks header dan logo LNDS transparan di footer dan halaman Tentang.
+- [ ] Persetujuan publikasi untuk enam layanan. Lingkup, pengecualian, serta proses tersedia di draft. Pembangunan mencakup rumah pribadi, komersial, dan subsidi sesuai FR-02.
 - [ ] Harga brosur belum terkonfirmasi: sumur bor mulai Rp12.000.000; atap mulai Rp140.000/m²; desain 3D mulai Rp400.000 untuk satu lantai. Tidak menjadi harga aktif pada konten.
 - [ ] Properti nyata: ID, foto berizin, lokasi publik, spesifikasi, harga, status, peran pemasaran, tanggal pembaruan, dan persetujuan publikasi.
 - [ ] Proyek nyata: dokumentasi berizin, jenis foto/render, lingkup, status, dan lokasi yang boleh ditampilkan; dokumen portofolio pendukung.

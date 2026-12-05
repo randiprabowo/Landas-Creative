@@ -24,6 +24,10 @@ const contexts: MessageContext[] = [
         {site.serviceAreas.length > 0 && <div><dt>Area layanan</dt><dd>{site.serviceAreas.join(', ')}</dd></div>}
       </dl>
       {!site.publicAddress && site.serviceAreas.length === 0 && <p class="muted">{copy.areaEmpty}</p>}
+      {copy.preparation.length > 0 && <div class="partnership-terms">
+        <h3>Yang bisa Anda siapkan</h3>
+        <ul>{copy.preparation.map((item) => <li>{item}</li>)}</ul>
+      </div>}
       <a class="contact-alternative" href="/kemitraan">Ingin membahas kemitraan? ↗</a>
     </section>
     <MessageForm contexts={contexts} />

@@ -4,17 +4,23 @@
     "title": "Ceritakan rencana Anda.",
     "description": "Siapkan kebutuhan, lokasi, dan hal yang ingin Anda diskusikan agar percakapan berikutnya lebih terarah.",
     "informationTitle": "Mari mulai dari kebutuhan.",
-    "introduction": "Jelaskan kebutuhan dan lokasi umum Anda. Untuk properti, sebutkan pilihan yang ingin ditanyakan. Untuk pekerjaan, ceritakan gambaran lingkupnya.",
+    "introduction": "Jelaskan kebutuhan dan lokasi umum Anda. Untuk properti, sebutkan jenis unit yang dicari. Untuk website atau aplikasi, jelaskan tujuan dan fitur yang dibutuhkan.",
     "pendingNotice": "Kanal WhatsApp resmi sedang disiapkan. Anda tetap dapat menyusun dan meninjau pesan di sini; pesan belum dapat dibuka ke tim kami.",
     "areaEmpty": "Informasi area layanan dan alamat publik akan ditampilkan setelah tersedia.",
-    "formTitle": "Susun pesan konsultasi"
+    "formTitle": "Susun pesan konsultasi",
+    "preparation": [
+      "Jenis layanan dan gambaran hasil yang diharapkan.",
+      "Lokasi umum serta kondisi lahan atau akses kerja, jika relevan.",
+      "Ukuran, spesifikasi, atau fitur utama yang dibutuhkan.",
+      "Perkiraan anggaran dan target waktu."
+    ]
   },
   "partnership": {
     "eyebrow": "Kemitraan",
     "title": "Buka ruang untuk tumbuh bersama.",
     "description": "Tertarik bergabung sebagai agen pemasaran? Sampaikan minat Anda untuk mengenal peluang kemitraan bersama Landas Creative.",
     "informationTitle": "Kenali peluangnya, bahas kebutuhannya.",
-    "introduction": "Halaman ini membantu Anda menyiapkan perkenalan dan pertanyaan tentang kemitraan agen pemasaran properti.",
+    "introduction": "Landas Creative menerima pertanyaan dari calon agen freelance pemasaran properti. Ceritakan pengalaman dan wilayah aktivitas Anda untuk memulai pembicaraan.",
     "terms": null,
     "termsPending": "Informasi alur bergabung dan ketentuan kemitraan sedang disiapkan. Cakupan peran, mekanisme kerja, dan imbalan perlu dibahas serta disepakati bersama.",
     "preparation": ["Nama dan wilayah aktivitas Anda.", "Pengalaman yang relevan, bila ada.", "Bentuk kerja sama dan pertanyaan yang ingin dibahas."],

@@ -1,27 +1,34 @@
 {
   "hero": {
-    "eyebrow": "Konstruksi · Properti · Infrastruktur Air",
+    "eyebrow": "Konstruksi · Properti · Infrastruktur Air · Digital",
     "title": "Merencanakan dengan jelas.",
     "accent": "Membangun dengan terarah.",
-    "description": "Landas Creative membantu kebutuhan pembangunan rumah, desain 3D, sumur bor, baja ringan, dan pemasaran properti melalui proses yang terencana.",
+    "description": "Landas Creative membantu Anda merencanakan dan membangun rumah, membuat sumur bor dan atap baja ringan, memasarkan properti, serta mengembangkan website dan aplikasi.",
     "primaryLabel": "Konsultasikan Kebutuhan",
     "secondaryLabel": "Jelajahi Properti",
-    "media": { "src": null, "alt": "", "caption": "", "kind": "foto-proyek", "permissionConfirmed": false }
+    "media": {
+      "src": null,
+      "alt": "",
+      "caption": "",
+      "kind": "ilustrasi",
+      "permissionConfirmed": false
+    }
   },
   "introduction": {
     "eyebrow": "Landas Creative",
-    "title": "Landasan yang jelas untuk setiap rencana.",
-    "description": "Dari merencanakan ruang hingga mewujudkan kebutuhan pembangunan dan properti, setiap langkah dimulai dengan memahami kebutuhan Anda.",
+    "title": "Fondasi yang kuat untuk bertumbuh.",
+    "description": "Kami membantu klien memahami tahapan pekerjaan, menetapkan lingkup, dan mengelola pembangunan atau pengembangan solusi digital secara terstruktur.",
     "commitments": [
-      { "title": "Perencanaan jelas", "description": "Menyamakan kebutuhan dan arah pekerjaan sejak awal." },
-      { "title": "Lingkup transparan", "description": "Membahas cakupan, spesifikasi, dan batas pekerjaan bersama." },
-      { "title": "Komunikasi progres", "description": "Menjaga komunikasi tentang perkembangan dan langkah berikutnya." }
+      { "title": "Perencanaan awal", "description": "Sepakati kebutuhan, anggaran, dan arah pekerjaan sejak konsultasi." },
+      { "title": "Lingkup tertulis", "description": "Bahas cakupan, spesifikasi, biaya, dan jadwal sebelum pekerjaan dimulai." },
+      { "title": "Komunikasi progres", "description": "Koordinasikan pekerjaan serta sampaikan perkembangan dan kendala secara berkala." },
+      { "title": "Mutu dan keselamatan", "description": "Periksa mutu pelaksanaan, jaga keselamatan kerja, dan dokumentasikan progres." }
     ]
   },
   "services": {
     "eyebrow": "Layanan",
     "title": "Mulai dari kebutuhan Anda.",
-    "description": "Kenali lingkup pekerjaan sebelum menentukan langkah berikutnya.",
+    "description": "Dari pembangunan rumah, sumur bor, atap baja ringan, desain 3D, dan pemasaran properti hingga pembuatan website dan aplikasi.",
     "emptyTitle": "Rincian layanan sedang disiapkan.",
     "emptyDescription": "Informasi lingkup pekerjaan dan proses tiap layanan akan ditampilkan setelah siap. Sambil menunggu, kenali alur kerja untuk menyiapkan kebutuhan Anda.",
     "emptyActionLabel": "Lihat Cara Kerja"
@@ -31,13 +38,13 @@
   "workflow": {
     "eyebrow": "Cara kerja",
     "title": "Langkah terarah, dari awal hingga akhir.",
-    "description": "Berawal dari percakapan tentang kebutuhan Anda. Alur menyesuaikan lingkup pekerjaan dan kondisi lokasi.",
+    "description": "Alur ini menggambarkan pekerjaan konstruksi. Cakupan dan tahapan ditetapkan melalui penawaran sesuai kebutuhan proyek.",
     "steps": [
       { "title": "Konsultasi", "description": "Ceritakan kebutuhan, lokasi, dan gambaran rencana Anda." },
       { "title": "Survei", "description": "Tinjau kondisi lokasi dan kebutuhan teknis yang relevan." },
-      { "title": "Rencana & penawaran", "description": "Bahas lingkup, spesifikasi, serta penawaran pekerjaan." },
-      { "title": "Pelaksanaan", "description": "Pekerjaan mengikuti lingkup dan rencana yang disepakati." },
-      { "title": "Serah terima", "description": "Tinjau hasil pekerjaan sesuai lingkup yang disepakati." }
+      { "title": "Rancangan, RAB & kontrak", "description": "Bahas gambar, spesifikasi, biaya, jadwal, dan tanggung jawab tiap pihak." },
+      { "title": "Pelaksanaan & pengawasan", "description": "Periksa mutu dan dokumentasikan perkembangan pada tiap tahap." },
+      { "title": "Pemeriksaan & serah terima", "description": "Tinjau fungsi, daftar perbaikan, serta dokumen yang disepakati." }
     ]
   },
   "partnership": {
@@ -49,8 +56,8 @@
   },
   "closing": {
     "eyebrow": "Mari merencanakan",
-    "title": "Punya rencana pembangunan atau sedang mencari properti?",
-    "description": "Mulai dengan mencatat kebutuhan, lokasi, dan gambaran lingkup pekerjaan. Kenali prosesnya agar langkah berikutnya lebih terarah.",
+    "title": "Punya rencana pembangunan, properti, atau proyek digital?",
+    "description": "Siapkan kebutuhan, lokasi atau cakupan, perkiraan anggaran, dan target waktu untuk memulai konsultasi.",
     "actionLabel": "Siapkan Konsultasi"
   },
   "availability": {
@@ -58,5 +65,5 @@
     "properties": "Informasi properti sedang disiapkan. Pilihan akan ditampilkan setelah datanya tersedia.",
     "projects": "Dokumentasi proyek akan ditambahkan setelah siap dipublikasikan."
   },
-  "footer": { "description": "Perencanaan, pembangunan, dan properti melalui proses yang terarah." }
+  "footer": { "description": "Layanan konstruksi, properti, dan pengembangan website serta aplikasi." }
 }

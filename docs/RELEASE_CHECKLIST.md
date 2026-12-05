@@ -4,14 +4,14 @@ Catatan internal. Tahap 6 menyiapkan prosedur, bukan menginstruksikan publikasi.
 
 ## Versi yang sedang ditinjau
 
-Snapshot lokal 22 November 2026 mencakup layout footer dan breadcrumb terbaru. CMS tersedia melalui server development. Konfigurasi akses daring menunggu repository dan aplikasi OAuth pemilik.
+Versi workspace 6 Desember 2026 memuat pembaruan proposal dan sudah melalui QA lokal. CMS tersedia lewat server development dan build dengan backend GitHub yang telah dikonfigurasi. Build ini menunggu deployment manual oleh pemilik.
 
-- [x] Alur simpan CMS telah diuji lokal dengan salinan data. Build dengan konfigurasi awal mengeluarkan situs pengunjung saja.
-- [ ] Bila mengaktifkan editor daring, uji login GitLab dengan akun editor, penolakan akses akun tanpa izin, commit ke branch yang dipilih, serta build dari revisi tersebut.
+- [x] Uji simpan profil tim pada salinan data lokal. [Bukti uji CMS](verification/proposal-2026-12/cms-audit.json)
+- [ ] Uji login CMS daring dengan akun GitHub editor, hak tulis pada repository dan branch yang dipilih, serta build dari revisi yang disimpan.
 
 - Snapshot lokal terbaru `2026-11-21T23-41-50-855Z-07e1b3ec41`. Verifikasi 22 berkas menghasilkan 0 perbedaan.
 - Status: **local-review-only / not-ready**, `deploymentApproved: false`.
-- Domain/target hosting/ID deployment: belum ditetapkan; belum ada versi live.
+- Target hosting aktif menurut pemilik adalah Cloudflare Workers. Domain resmi dan ID deployment untuk pembaruan proposal belum dicatat.
 - Snapshot Tahap 6 `2026-11-14T10-52-05-929Z-8143b9dcb9` tersimpan sebagai versi sebelumnya. Setelah menyunting data untuk peluncuran, buat snapshot dari versi yang sudah Anda setujui.
 
 ## Data dan instruksi pemilik
@@ -19,7 +19,7 @@ Snapshot lokal 22 November 2026 mencakup layout footer dan breadcrumb terbaru. C
 - [ ] Domain resmi, target hosting, pemilik akun, serta biaya bila ada sudah ditetapkan sesuai instruksi.
 - [ ] Kanal WhatsApp dikonfirmasi dan aktivasi diinstruksikan; nomor referensi belum dianggap final.
 - [ ] Area layanan/alamat bila ditampilkan benar. Email, media sosial, visi/misi boleh tetap kosong bila belum tersedia.
-- [ ] Lingkup, proses, pengecualian, gambar, serta instruksi publikasi lima layanan lengkap; tidak mempromosikan draft sendiri.
+- [ ] Tinjau lingkup dan prosedur dari proposal, lengkapi gambar berizin, serta konfirmasi publikasi enam layanan.
 - [ ] Harga yang ditampilkan terkonfirmasi; bila belum tersedia, gunakan pesan informasi harga tanpa Rp0. Status properti dan peran pemasaran akurat.
 - [ ] Foto/proyek nyata, jenis render/foto, caption, alt, izin lokasi/gambar, dan logo yang dipakai benar.
 - [ ] Ketentuan kemitraan sesuai informasi resmi, tanpa janji komisi yang dibuat sendiri.

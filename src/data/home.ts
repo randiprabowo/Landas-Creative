@@ -22,7 +22,7 @@ const homeSchema = z.object({
       }
     }),
   }),
-  introduction: section.extend({ commitments: z.array(item).length(3) }),
+  introduction: section.extend({ commitments: z.array(item).min(3).max(4) }),
   services: section.extend({ emptyTitle: text, emptyDescription: text, emptyActionLabel: text }),
   properties: section,
   projects: section,

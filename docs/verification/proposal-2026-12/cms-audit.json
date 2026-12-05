@@ -1,0 +1,26 @@
+{
+  "editor": "Sveltia CMS",
+  "storage": "isolated browser file system",
+  "membersPreserved": 4,
+  "titleSaved": true,
+  "productionAbout": [
+    {
+      "width": 360,
+      "documentWidth": 360,
+      "cards": 4,
+      "detailsKeyboard": "passed"
+    },
+    {
+      "width": 768,
+      "documentWidth": 768,
+      "cards": 4,
+      "detailsKeyboard": "passed"
+    },
+    {
+      "width": 1440,
+      "documentWidth": 1440,
+      "cards": 4,
+      "detailsKeyboard": "passed"
+    }
+  ]
+}

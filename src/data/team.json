@@ -1,0 +1,96 @@
+{
+  "eyebrow": "Portofolio tim",
+  "title": "Kenali tim kami",
+  "description": "Profil, keahlian, dan contoh pekerjaan dari pengalaman pribadi anggota tim Landas Creative.",
+  "members": [
+    {
+      "name": "Randa Admiral, S.T.",
+      "role": "Mechanical Engineer · Desain & Simulasi",
+      "location": "Bandar Lampung",
+      "visible": true,
+      "bio": "Sarjana Teknik Mesin dengan fokus pada desain mekanik, simulasi numerik, perpindahan panas, dan konversi energi. Berpengalaman dalam pemodelan 3D, analisis CFD dan FEA, serta penyusunan laporan teknis.",
+      "skills": ["AutoCAD", "Autodesk Inventor", "Fusion 360", "ANSYS Fluent", "ANSYS Mechanical", "3D Printing", "Microsoft Office"],
+      "experience": [
+        { "title": "Planning & Maintenance Inspection Draftsman", "description": "PT Bukit Asam Tbk. Gambar teknik 2D dan 3D untuk conveyor, chute, hopper, dan struktur baja pendukung. Menangani revisi dan dokumentasi gambar." },
+        { "title": "3D Printing Engineer", "description": "Pijar Insan Indonesia. Asisten pelatihan Autodesk Inventor di Politeknik Negeri Lampung serta pelatihan slicer dan pengoperasian mesin 3D printing." }
+      ],
+      "training": [
+        "S1 Teknik Mesin, Universitas Lampung (2016–2023)",
+        "Training Creo & Ansys Basic, Aca Pacific",
+        "Basic Introduction of CFD Ansys Fluent, Optimaxx Prima Teknik"
+      ],
+      "personalWork": [
+        { "title": "Turbin vortex", "description": "Desain, simulasi ANSYS Fluent, eksperimen, dan validasi di Lab Mekanika Fluida." },
+        { "title": "Penukar panas shell & tube", "description": "Desain dan simulasi dengan material perubahan fasa dan variasi baffle." },
+        { "title": "Boiler & pulverized coal", "description": "Simulasi pembakaran batu bara serbuk dengan variasi excess air." },
+        { "title": "Pengering cengkeh", "description": "Simulasi aliran dan temperatur ruang pengering, PT PLN." },
+        { "title": "Secondary crusher", "description": "Pemodelan 3D dan gambar rakitan mesin penghancur." },
+        { "title": "Lampu PJU tenaga surya", "description": "Desain dan gambar teknik tiang lampu jalan." }
+      ],
+      "profileLink": { "label": "Portofolio GrabCAD", "url": "https://grabcad.com/randa.admiral-1/models" }
+    },
+    {
+      "name": "Randi Prabowo",
+      "role": "Web Developer · Full Stack & Backend",
+      "location": "Bandar Lampung",
+      "visible": true,
+      "bio": "Web developer dengan fokus pada MERN Stack, React, dan Next.js. Berpengalaman membangun aplikasi web responsif, mengembangkan REST API, serta mengelola database dengan Python dan PostgreSQL.",
+      "skills": ["JavaScript", "Python", "React", "Next.js", "Node.js", "Express", "MongoDB", "MySQL", "PostgreSQL", "Git", "REST API", "Agile", "Photoshop", "Canva"],
+      "experience": [
+        { "title": "Backend Developer", "description": "Solvera Global Teknologi, Tangerang (Jan–Jul 2026). Pengembangan platform jejaring profesional bersama tim lintas fungsi." },
+        { "title": "School Resource Officer & Web Developer", "description": "SDIT Fitrah Insani Langkapura (sejak Nov 2020). Pengembangan dan pemeliharaan website sekolah serta sistem sumber daya digital." },
+        { "title": "Digital Marketing & Web Developer", "description": "Sentra Masjid (Nov 2019–Jan 2020). Konten media sosial dan website WordPress." }
+      ],
+      "training": [
+        "S1 Sistem Informasi, Universitas Teknokrat Indonesia (2015–2019)",
+        "Full Stack Developer Bootcamp, Dicoding (Mar–Sep 2025)",
+        "React JS Bootcamp, WPU Course (Apr–Mei 2025)",
+        "Front End Developer Bootcamp, Harisenin.com (Agu 2024–Jan 2025)",
+        "React Web Developer Expert, Dicoding"
+      ],
+      "personalWork": [
+        { "title": "BROD · Jejaring profesional", "description": "Pengembangan backend, REST API Python, dan PostgreSQL untuk modul kontak, feed, pesan, dan jejaring." },
+        { "title": "EduAkses · Belajar online", "description": "Proyek akhir tim. Pengerjaan komponen React, manajemen pengguna, modul belajar, dan integrasi REST API." }
+      ],
+      "profileLink": { "label": "Profil LinkedIn", "url": "https://www.linkedin.com/in/randiprabowo-1152861a6" }
+    },
+    {
+      "name": "Inggo Prayogo",
+      "role": "UI/UX Designer · Perencana & Pengawas Proyek",
+      "location": "Bandar Lampung",
+      "visible": true,
+      "bio": "Berpengalaman dalam UI/UX, perencanaan bangunan, pengawasan konstruksi, estimasi lapangan, dan administrasi perizinan bangunan serta tanah.",
+      "skills": ["UI/UX Design", "Perencanaan website", "Site plan", "Pengawasan proyek", "Estimasi konstruksi", "Administrasi perizinan", "Pengembangan properti", "Koordinasi proyek"],
+      "experience": [
+        { "title": "Perencanaan perumahan subsidi dan komersial", "description": "Perencanaan site plan, kebutuhan lahan, pembagian kavling, serta tata letak bangunan dan fasilitas (2021–2026)." },
+        { "title": "Pengawasan pekerjaan bangunan", "description": "Griya Niar Hostel. Pengawasan pembangunan dan renovasi, pemantauan progres, mutu, dan kebutuhan material." },
+        { "title": "Estimasi lapangan dan koordinasi perizinan", "description": "Pengukuran volume pekerjaan, estimasi material dan tenaga kerja, serta pemeriksaan kelengkapan dokumen." },
+        { "title": "UI/UX dan perencanaan website", "description": "Penyusunan rancangan antarmuka, pengalaman pengguna, dan struktur website." }
+      ],
+      "personalWork": [
+        { "title": "Site plan perumahan", "description": "Pembagian kavling dan rancangan tata letak." },
+        { "title": "Pengawasan lapangan", "description": "Pengawasan pembangunan dan renovasi Griya Niar Hostel." },
+        { "title": "Desain website", "description": "Rancangan antarmuka dan pengalaman pengguna." }
+      ]
+    },
+    {
+      "name": "Bagas Hangestu Satoto",
+      "role": "Digital Marketing · Administrasi · Negosiasi",
+      "location": "Bandar Lampung",
+      "visible": true,
+      "bio": "Berpengalaman dalam layanan pelanggan, administrasi, penjualan, serta pemasaran digital properti.",
+      "skills": ["Digital marketing", "Copywriting", "Negosiasi", "Administrasi", "Data entry", "Layanan pelanggan", "Canva"],
+      "experience": [
+        { "title": "Digital Marketing / Surveyor", "description": "CV Almahyra Properti Lampung. Pemasaran dan branding properti, copywriting, serta pemasangan iklan digital." },
+        { "title": "Digital Marketing", "description": "PT Tunas Dwipa Matra. Pemasaran produk, konsep copywriting, dan iklan media sosial." },
+        { "title": "Administrasi Penjualan", "description": "PT Trigunung Padutama. Laporan penjualan, pengiriman, tindak lanjut konsumen, dan pencatatan pesanan." },
+        { "title": "General Admin", "description": "Yayasan Kartika Jaya Cabang XXVII Radin Intan. Agenda rapat, arsip, laporan kegiatan, dan administrasi sekolah." }
+      ],
+      "personalWork": [
+        { "title": "Materi pemasaran", "description": "Penyusunan konten dan iklan digital." },
+        { "title": "Survei lokasi", "description": "Dokumentasi survei properti." },
+        { "title": "Laporan penjualan", "description": "Penyusunan contoh laporan kerja penjualan." }
+      ]
+    }
+  ]
+}

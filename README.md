@@ -2,7 +2,7 @@
 
 Website profil, layanan, properti, dan portofolio **Landas Creative**. Logo **LNDS**, tagline **Foundations & Growth**. Bahasa utama Indonesia.
 
-**Pengelola konten lokal tersedia di `/admin`.** Sveltia CMS menyimpan perubahan ke Markdown, JSON, dan folder gambar. Website pengunjung tetap statis. Lima layanan masih draft, katalog properti dan proyek kosong, WhatsApp dan indexing menunggu persetujuan. [Panduan konten dan CMS](docs/CONTENT_GUIDE.md) · [Deployment manual](docs/DEPLOYMENT_GUIDE.md) · [Checklist rilis](docs/RELEASE_CHECKLIST.md) · [Progres](docs/IMPLEMENTATION_PLAN.md).
+**Pengelola konten tersedia di `/admin`.** Sveltia CMS menyimpan perubahan ke Markdown, JSON, dan folder gambar. Halaman Tentang memuat profil tim dari proposal terbaru. Enam layanan, termasuk Website & Aplikasi, masih draft. Katalog properti dan proyek kosong. WhatsApp dan indexing menunggu persetujuan. [Panduan konten dan CMS](docs/CONTENT_GUIDE.md) · [Deployment manual](docs/DEPLOYMENT_GUIDE.md) · [Checklist rilis](docs/RELEASE_CHECKLIST.md) · [Progres](docs/IMPLEMENTATION_PLAN.md).
 
 Hasil pemeriksaan dan batas verifikasi setiap tahap tercatat di rencana implementasi. Warning koleksi kosong masih disengaja. Bukti tiap tahap disimpan di `docs/verification/`.
 
@@ -87,7 +87,7 @@ docs/
 references/
   logo.jpeg                   # Referensi asli, dipertahankan
 src/
-  assets/brand/logo.jpeg      # Salinan identik logo untuk optimasi Astro
+  assets/brand/logo-lnds.png  # Logo transparan dari proposal terbaru
   assets/illustrations/      # SVG arsitektur konseptual, bukan bukti pekerjaan
   components/                # Kartu, PropertyCatalog, Gallery, MessageForm, navigasi/fallback
     details/                 # Template isi detail layanan/properti/proyek

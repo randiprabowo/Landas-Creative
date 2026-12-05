@@ -1,7 +1,7 @@
 {
   "brandName": "Landas Creative",
   "tagline": "Foundations & Growth",
-  "logo": "src/assets/brand/logo.jpeg",
+  "logo": "src/assets/brand/logo-lnds.png",
   "whatsappNumber": "6287851996059",
   "whatsappConfirmed": false,
   "email": null,
@@ -12,6 +12,6 @@
   "indexingEnabled": false,
   "defaultSeo": {
     "title": "Landas Creative | Foundations & Growth",
-    "description": "Landas Creative membantu kebutuhan pembangunan rumah, desain 3D, sumur bor, atap spandek dan baja ringan, serta pemasaran properti."
+    "description": "Landas Creative menyediakan layanan pembangunan rumah, desain 3D, sumur bor, atap spandek dan baja ringan, pemasaran properti, serta pembuatan website dan aplikasi."
   }
 }

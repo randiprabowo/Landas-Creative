@@ -86,14 +86,14 @@ const projects = allProjects.filter((entry) => entry.data.featured).slice(0, 3);
   @media (min-width: 768px) {
     .hero-description { font-size: var(--text-lead); }
     .intro-heading { grid-template-columns: 1fr 2fr; gap: var(--space-8); }
-    .commitments { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-8); }
+    .commitments { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-8); }
     .service-empty { grid-template-columns: 64px minmax(0, 1fr); padding: var(--space-8); }
   }
   @media (min-width: 1024px) {
     .hero { padding-block: var(--space-20); }
     .hero-grid { grid-template-columns: 0.9fr 1.1fr; gap: var(--space-12); }
     .intro-heading { margin-bottom: var(--space-12); }
-    .commitments { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-16); }
+    .commitments { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
     .service-empty { padding: var(--space-12); gap: var(--space-8); }
   }
 </style>

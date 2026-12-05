@@ -1,0 +1,70 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import ContentImage from './ContentImage.astro';
+import { team } from '../data/team';
+import { resolveAsset } from '../utils/assets';
+
+const members = team.members.filter((member) => member.visible);
+---
+{members.length > 0 && <section class="team-section" aria-labelledby="team-heading">
+  <SectionHeading id="team-heading" eyebrow={team.eyebrow} title={team.title} description={team.description} />
+  <div class="team-grid">
+    {members.map((member) => <article class="team-card">
+      {member.photo?.permissionConfirmed && <div class="portrait">
+        <ContentImage src={resolveAsset(member.photo.src)} alt={member.photo.alt} showKind={false} sizes="104px" />
+      </div>}
+      <header>
+        <h3>{member.name}</h3>
+        <p class="team-role">{member.role}</p>
+        {member.location && <p class="team-location">{member.location}</p>}
+      </header>
+      <p class="muted">{member.bio}</p>
+      {(member.experience.length > 0 || member.personalWork.length > 0 || member.skills.length > 0 || member.training.length > 0) && <details>
+        <summary>Pengalaman & karya<span class="sr-only"> {member.name}</span></summary>
+        {member.experience.length > 0 && <div class="team-detail">
+          <h4>Pengalaman</h4>
+          <dl>{member.experience.map(({ title, description }) => <div><dt>{title}</dt><dd>{description}</dd></div>)}</dl>
+        </div>}
+        {member.personalWork.length > 0 && <div class="team-detail">
+          <h4>Contoh pekerjaan pribadi</h4>
+          <dl>{member.personalWork.map(({ title, description }) => <div><dt>{title}</dt><dd>{description}</dd></div>)}</dl>
+        </div>}
+        {member.skills.length > 0 && <div class="team-detail">
+          <h4>Keahlian</h4>
+          <ul class="team-skills">{member.skills.map((skill) => <li>{skill}</li>)}</ul>
+        </div>}
+        {member.training.length > 0 && <div class="team-detail">
+          <h4>Pendidikan & pelatihan</h4>
+          <ul>{member.training.map((course) => <li>{course}</li>)}</ul>
+        </div>}
+      </details>}
+      {member.profileLink && <a class="team-link" href={member.profileLink.url}>
+        {member.profileLink.label}<span class="sr-only"> {member.name}</span> <span aria-hidden="true">↗</span>
+      </a>}
+    </article>)}
+  </div>
+</section>}
+
+<style>
+  .team-section { margin-top: var(--section-space); }
+  .team-grid { display: grid; align-items: start; gap: var(--space-6); }
+  .team-card { min-width: 0; padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--color-border); border-radius: var(--radius-card); background: var(--color-surface); }
+  .portrait { max-width: 104px; overflow: hidden; border-radius: var(--radius-control); margin-bottom: var(--space-4); }
+  h3 { margin: 0 0 var(--space-2); text-wrap: unset; }
+  .team-role { margin: 0; color: var(--color-brand); font-weight: 600; }
+  .team-location { margin: 0; color: var(--color-muted); font-size: var(--text-caption); }
+  header { margin-bottom: var(--space-4); }
+  details { border-block: 1px solid var(--color-border); }
+  summary { padding-block: var(--space-3); min-height: 48px; cursor: pointer; color: var(--color-brand); font-weight: 600; }
+  .team-detail { padding-block: var(--space-2); }
+  h4 { margin: 0 0 var(--space-2); }
+  dl, ul { margin-block: 0 var(--space-2); }
+  ul { padding-inline-start: var(--space-6); }
+  dl > div + div { margin-top: var(--space-3); }
+  dt { font-weight: 600; }
+  dd { margin: 0; color: var(--color-muted); }
+  .team-skills { display: flex; flex-wrap: wrap; gap: var(--space-2); list-style: none; padding: 0; }
+  .team-skills li { padding: .15rem .6rem; border-radius: var(--radius-control); background: var(--color-surface-soft); font-size: var(--text-caption); }
+  .team-link { display: inline-flex; align-items: center; min-height: 44px; gap: var(--space-2); }
+  @media (min-width: 768px) { .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>

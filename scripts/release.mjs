@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { join, resolve, relative, sep } from 'node:path';
 import { fileInventory, inventoryDigest, inventoryDifferences } from './lib/release-files.mjs';
 import { spawn } from 'node:child_process';
+import { serviceCategories } from '../src/data/labels.ts';
 
 const command = process.argv[2];
 const root = process.cwd();
@@ -24,7 +25,9 @@ async function readiness() {
   if (!site.whatsappConfirmed || !site.whatsappNumber) pending.push('Kanal WhatsApp resmi belum dikonfirmasi/diaktifkan.');
   if (!site.serviceAreas?.length) pending.push('Area layanan resmi belum tersedia.');
   const categories = new Set(services.filter((entry) => entry.published).map((entry) => entry.category));
-  for (const name of ['pembangunan-rumah', 'desain-3d', 'sumur-bor', 'atap-spandek-baja-ringan', 'pemasaran-properti']) if (!categories.has(name)) pending.push(`Konten layanan ${name} belum published sesuai persetujuan pemilik.`);
+  for (const name of serviceCategories) {
+    if (!categories.has(name)) pending.push(`Konten layanan ${name} belum published sesuai persetujuan pemilik.`);
+  }
   if (!contact.partnership.terms) pending.push('Ketentuan kemitraan resmi belum diisi.');
   return {
     status: pending.length ? 'not-ready' : 'manual-review-required',

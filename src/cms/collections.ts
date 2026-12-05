@@ -1,5 +1,5 @@
 import type { EntryCollection, Field } from '@sveltia/cms';
-import { categoryLabels, propertyTypeLabels, availabilityLabels, projectStatusLabels } from '../data/labels.ts';
+import { serviceCategories, propertyTypeLabels, availabilityLabels, projectStatusLabels } from '../data/labels.ts';
 import { group, kind, lines, mediaFields, permission, photo, prose, select, short, toggle } from './fields.ts';
 
 const slug: Field = { ...short('slug', 'Slug URL'), unique: true,
@@ -12,7 +12,7 @@ const common: Field[] = [
   { name: 'createdAt', label: 'Dibuat', widget: 'datetime', auto_now: ['create'], output_utc: true },
   { name: 'updatedAt', label: 'Diperbarui', widget: 'datetime', auto_now: true, output_utc: true },
 ];
-const category = select('category', 'Kategori pekerjaan', Object.keys(categoryLabels));
+const category = select('category', 'Kategori pekerjaan', serviceCategories);
 const imageFields = [photo('src', 'Berkas gambar'), short('alt', 'Deskripsi aksesibel'),
   prose('caption', 'Keterangan gambar', false), kind, permission];
 const gallery: Field = { name: 'images', label: 'Galeri foto dan visualisasi', widget: 'list', required: false, fields: imageFields };
