@@ -6,13 +6,21 @@
     "informationTitle": "Mari mulai dari kebutuhan.",
     "introduction": "Jelaskan kebutuhan dan lokasi umum Anda. Untuk properti, sebutkan jenis unit yang dicari. Untuk website atau aplikasi, jelaskan tujuan dan fitur yang dibutuhkan.",
     "pendingNotice": "Kanal WhatsApp resmi sedang disiapkan. Anda tetap dapat menyusun dan meninjau pesan di sini; pesan belum dapat dibuka ke tim kami.",
-    "areaEmpty": "Informasi area layanan dan alamat publik akan ditampilkan setelah tersedia.",
+    "areaEmpty": "Sebutkan kota atau kecamatan proyek agar jangkauan layanan dan akses lokasi bisa dibahas saat konsultasi.",
     "formTitle": "Susun pesan konsultasi",
     "preparation": [
       "Jenis layanan dan gambaran hasil yang diharapkan.",
-      "Lokasi umum serta kondisi lahan atau akses kerja, jika relevan.",
+      "Lokasi umum proyek, kondisi lahan, ukuran, status lahan, dan akses kerja bila relevan.",
       "Ukuran, spesifikasi, atau fitur utama yang dibutuhkan.",
-      "Perkiraan anggaran dan target waktu."
+      "Perkiraan anggaran, waktu mulai, dan target penyelesaian.",
+      "Informasikan ketersediaan foto lahan, gambar, atau denah saat menyusun pesan."
+    ],
+    "projectDocuments": [
+      "Data penanggung jawab proyek dan informasi status lahan serta batas bidang.",
+      "Gambar desain, spesifikasi, dan rencana anggaran biaya (RAB).",
+      "Persetujuan dan perizinan sesuai jenis pekerjaan dan lokasi proyek.",
+      "Kontrak, jadwal, termin pembayaran, dan catatan perubahan pekerjaan.",
+      "Catatan inspeksi, dokumentasi progres, daftar perbaikan, dan berita acara serah terima."
     ]
   },
   "partnership": {

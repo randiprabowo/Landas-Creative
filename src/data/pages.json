@@ -13,7 +13,7 @@
     "title": "Ruang untuk rencana berikutnya.",
     "description": "Pilihan rumah dan ruko dengan informasi lokasi, spesifikasi, harga, dan status ketersediaan.",
     "emptyTitle": "Informasi properti sedang disiapkan.",
-    "emptyDescription": "Belum ada pilihan properti yang dapat ditampilkan saat ini. Informasi akan ditambahkan setelah siap, lengkap dengan spesifikasi dan status ketersediaannya.",
+    "emptyDescription": "Sambil menunggu daftar unit, siapkan jenis properti yang Anda cari, lokasi pilihan, dan kisaran anggaran. Tim dapat membahas kebutuhan rumah pribadi, rumah komersial, rumah subsidi, atau ruko.",
     "actionLabel": "Konsultasikan Kebutuhan",
     "actionHref": "/kontak#pesan"
   },
@@ -22,8 +22,8 @@
     "title": "Kenali pekerjaan, dari rencana hingga hasil.",
     "description": "Lingkup dan dokumentasi proyek Landas Creative. Foto pekerjaan dan visualisasi dibedakan agar konteksnya jelas.",
     "emptyTitle": "Dokumentasi proyek sedang disiapkan.",
-    "emptyDescription": "Dokumentasi proyek akan ditambahkan setelah siap dipublikasikan. Setiap gambar akan disertai konteks, jenis pekerjaan, dan status proyek.",
-    "actionLabel": "Kenali Landas Creative",
+    "emptyDescription": "Pelajari pengalaman tim melalui contoh pekerjaan pribadi di bidang desain teknik, pengembangan aplikasi, pengawasan lapangan, dan pemasaran.",
+    "actionLabel": "Kenali Tim Landas Creative",
     "actionHref": "/tentang"
   },
   "about": {

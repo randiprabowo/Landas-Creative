@@ -8,7 +8,7 @@
 4. Gunakan **Beranda dan footer**, **Katalog, profil, privasi dan 404**, **Halaman kontak, kemitraan dan formulir**, atau **Profil dan karya anggota tim** untuk menyunting teks. Buka bagian yang diinginkan, ubah kolomnya, lalu klik **Save**. Kolom opsional yang dikosongkan dapat dihapus oleh CMS dari JSON. Website menampilkan kondisi kosong yang sesuai.
 5. Di **Layanan**, **Properti**, atau **Portofolio proyek**, buka entri untuk mengubahnya, atau pilih **New**. Entri baru berawal sebagai `draft`. Pertahankan ID dan tautan lama saat memperbarui. Untuk menarik entri dari tampilan publik, ubah ke `draft`, lalu build dan unggah versi baru. Sebelum menghapus permanen, periksa rujukan layanan dan proyek.
 6. Gunakan pemilih gambar pada sampul, galeri, hero, atau denah untuk mengunggah aset. Isi deskripsi aksesibel, jenis gambar, keterangan, dan izin. Periksa kembali urutan gambar karena gambar pertama dipakai sebagai sampul katalog. Keterangan wajib untuk dokumentasi proyek terbit. Simpan hanya media dan lokasi yang pemiliknya izinkan.
-7. Tinjau perubahan di tab website. Daftar dan detail publik mengikuti status `published`. Simpan entri sebagai draft selama data belum lengkap. Jalankan `npm run check`, `npm test`, dan `npm run build` sebelum upload manual. Jika menggunakan CMS daring, lihat pengaturan branch dan deploy pada panduan berikut. [Panduan deployment dan login CMS](DEPLOYMENT_GUIDE.md#akses-editor-setelah-mvp)
+7. Tinjau perubahan di tab website. Daftar properti, daftar proyek, dan rute detail mengikuti status `published`. Ikhtisar layanan memiliki sakelar sendiri. Jalankan `npm run check`, `npm test`, dan `npm run build` sebelum upload manual. Jika menggunakan CMS daring, lihat pengaturan branch dan deploy pada panduan berikut. [Panduan deployment dan login CMS](DEPLOYMENT_GUIDE.md#akses-editor-setelah-mvp)
 
 CMS menulis berkas yang sama dengan alur penyuntingan manual di bawah. Definisi formulir berada di `src/cms/settings.ts` dan `src/cms/collections.ts`. Teks editorial dikelola melalui panel. Komponen, label kontrol sistem dan perilaku formulir dikelola di kode. Teks antarmuka bawaan CMS mengikuti bahasa yang tersedia, dan nama bagian serta kolom project menggunakan bahasa Indonesia. Rincian pemilihan folder ada di [panduan lokal Sveltia](https://sveltiacms.app/en/docs/workflows/local).
 
@@ -22,7 +22,7 @@ CMS menulis berkas yang sama dengan alur penyuntingan manual di bawah. Definisi 
 | Copy kontak, kemitraan, ketentuan opsional, dan penjelasan form | `src/data/contact.json` | `partnership.terms` tetap null sampai teks resmi disetujui. Validasi di `contact.ts`. |
 | Profil, keahlian, dan karya pribadi anggota tim | `src/data/team.json` | Edit lewat **Profil dan karya anggota tim**. Opsi **Tampilkan profil** mengatur visibilitas di halaman Tentang. Tambahkan foto setelah izin diperoleh. |
 | Foto hero dan status izin | `hero.media` dalam `src/data/home.json` | Aset lokal dan izin wajib; foto tidak disetujui tidak ditampilkan. |
-| Layanan | `src/content/services/*.md` | Enam entri termasuk Website & Aplikasi saat ini berstatus **draft**. ID berasal dari nama berkas. |
+| Layanan | `src/content/services/*.md` | Ikhtisar enam layanan aktif. Detail keenam entri berstatus **draft**. ID berasal dari nama berkas. |
 | Properti | `src/content/properties.json` | Masih `[]`; setiap objek nyata nantinya mempunyai `id` dan `slug` unik. |
 | Proyek/portofolio | `src/content/projects.json` | Masih `[]`; bukan salinan brosur yang belum diverifikasi. |
 | Foto/aset produksi | `src/assets/` | Logo proposal di `brand/logo-lnds.png`. Unggahan gambar berizin disimpan di `photos/`. |
@@ -42,6 +42,12 @@ CMS menulis berkas yang sama dengan alur penyuntingan manual di bawah. Definisi 
 6. Label tombol dapat diubah melalui JSON. Tujuannya tetap ditentukan dalam template beranda. Jangan mengklaim pengiriman pesan atau aktivasi kontak yang belum dikonfirmasi.
 
 Tombol utama hero dan CTA penutup membuka `/kontak#pesan`. Tombol Jelajahi Properti menuju `/properti`, termasuk ketika katalog kosong. Tombol kemitraan membuka `/kemitraan`. Form menjelaskan status kontak dan dapat menampilkan pratinjau tanpa mengirim pesan.
+
+## Memperbarui ikhtisar layanan dan foto
+
+1. Di **Layanan**, buka entri yang ingin diubah. Sakelar **Tampilkan ikhtisar di beranda dan katalog** memakai judul, ringkasan, lingkup, langkah kerja, serta gambar sampul yang izinnya sudah dikonfirmasi. Saat detail masih draft, pengunjung dapat membuka lingkup dan langkah di katalog. Uraian Markdown, harga, dan rute detail menunggu publikasi.
+2. Untuk mengganti foto, buka **Gambar sampul**, pilih atau unggah gambar, lalu isi deskripsi aksesibel, jenis, keterangan, dan izin. Perbarui **Atribusi gambar** sesuai berkas baru. Hapus atribusi lama jika tidak lagi berlaku.
+3. Enam foto ilustrasi tersimpan di `src/assets/photos/`. Kolom atribusi tiap layanan memuat kreator, sumber, dan lisensi. Foto pengeboran oleh Mcfly05 dipotong, diperkecil, dan dikonversi ke WebP dengan lisensi CC BY-SA 4.0. Lima foto lainnya menggunakan Unsplash License. [Sumber foto pengeboran](https://commons.wikimedia.org/wiki/File:Water_well_drilling_rig.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Unsplash License](https://unsplash.com/license)
 
 ## Mengisi identitas dan kontak
 
@@ -207,7 +213,7 @@ Perubahan lokal tidak otomatis menjadi website live. Deployment tetap memerlukan
 
 - [ ] Logo transparan/SVG resmi untuk header.
 - [ ] Foto hero asli berizin, alt, caption, dan jenis media.
-- [ ] Gambar berizin, konfirmasi harga, dan instruksi publikasi untuk enam layanan. Cakupan dan proses dari proposal telah dimasukkan ke draft.
+- [ ] Konfirmasi harga dan instruksi publikasi detail enam layanan. Ikhtisar memakai foto ilustrasi berlisensi yang bisa diganti lewat CMS.
 - [ ] Konfirmasi nomor WhatsApp dan kanal kontak lain.
 - [ ] Alamat/area layanan serta domain yang disetujui.
 - [ ] Harga dan syarat paket yang boleh ditampilkan; jangan menganggap harga brosur final.
@@ -229,7 +235,7 @@ Perubahan lokal tidak otomatis menjadi website live. Deployment tetap memerlukan
 1. **Siapkan sumber resmi**: catat informasi yang diberikan pemilik, lingkup yang disetujui, serta izin foto/lokasi. Simpan bukti persetujuan di tempat internal yang disepakati, bukan menempelkan dokumen pribadi di repo atau halaman publik.
 2. **Simpan versi sebelumnya** dengan mencadangkan sumber, lockfile dan aset yang akan diubah. Git sudah diinisialisasi untuk akses editor lokal. Riwayat commit dan remote baru tersedia setelah Anda menyiapkannya. Snapshot hasil build membantu pemulihan website.
 3. **Ubah satu kelompok konten**: ikuti tabel lokasi data. Pakai draft untuk entri baru; lengkapi field wajib sebelum meminta pemeriksaan konten. Jangan mengubah flag publikasi/kontak/indexing hanya agar kartu atau CTA terlihat pada preview.
-4. **Validasi dan preview**: jalankan check/test/build; preview produksi hanya menampilkan published. Untuk meninjau draft baru sebelum persetujuan, gunakan fixture di `src/dev` yang jelas berlabel DEMO; jangan mengimpor data tersebut ke koleksi publik. Preview bawaan hanya menampilkan fixture yang sudah dibuat, bukan seluruh draft secara otomatis.
+4. **Validasi dan preview**. Jalankan check, test, dan build. Preview produksi menampilkan entri published serta ikhtisar layanan yang diaktifkan. Gunakan fixture berlabel DEMO di `src/dev` untuk menguji desain dengan data contoh.
 5. **Periksa informasi dan tampilan**: alt/caption/jenis gambar, spesifikasi/harga/status, lokasi yang boleh dibagikan, ID/slug, tanggal, rujukan layanan/proyek, kondisi mobile, dan pesan WhatsApp. Koreksi konten pada sumber, bukan pada `dist/`.
 6. **Setelah instruksi yang sesuai**: ubah publishStatus/aktivasi yang disetujui, jalankan pemeriksaan lagi, buat snapshot baru, lalu ikuti proses rilis. Perubahan file lokal tidak langsung mengubah situs live.
 7. **Catat perubahan**: jenis perubahan, ID item, tanggal, sumber konfirmasi, pemeriksa, serta ID snapshot/deployment bila benar-benar dirilis. Jangan membuat tanggal/persetujuan atas nama pemilik.
@@ -252,7 +258,7 @@ Tidak disediakan listing produksi contoh dengan nilai buatan. Gunakan daftar fie
 
 - **Harga berubah**: masukkan angka rupiah utuh yang disetujui dan perbarui `updatedAt`. Jika angka sebelumnya ditarik tanpa pengganti, hilangkan field harga, bukan mengisi nol. Kartu/detail akan memakai pesan informasi harga.
 - **Properti dipesan/terjual**: ubah `availability` sesuai konfirmasi dan `updatedAt`. Pertahankan ID/slug untuk tautan lama. Status terjual meniadakan CTA survei; bila item tidak lagi dipilih untuk beranda, sesuaikan featured berdasarkan keputusan konten yang sebenarnya.
-- **Menarik dari publik**: setelah instruksi penarikan, set `publishStatus: "draft"`, build ulang, dan rilis pembaruan yang disetujui. Detail menjadi 404; tidak ada mekanisme redirect otomatis. Periksa apakah penarikan memang memerlukan 404 atau nanti perlu redirect provider.
+- **Menarik dari publik**. Set `publishStatus: "draft"`. Untuk menyembunyikan ikhtisar layanan juga, nonaktifkan **Tampilkan ikhtisar di beranda dan katalog**. Build ulang dan rilis pembaruan yang disetujui. Detail lama akan merespons 404. Jika perlu redirect, atur pada penyedia hosting.
 - **Mengganti slug**: ID tetap sama. URL lama tidak otomatis dialihkan. Catat URL lama/baru, perbaiki tautan yang dimiliki, dan siapkan redirect pada host setelah provider ditentukan. Untuk perubahan judul saja, pertahankan slug bila tidak perlu mengganti URL.
 - **Menghapus entri**: periksa referensi dari semua entri termasuk draft. Penghapusan target tanpa mengubah referensi akan menggagalkan build. Pertahankan salinan sumber untuk pemulihan; jangan menghapus aset yang masih dipakai hero/entri lain.
 

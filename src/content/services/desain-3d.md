@@ -2,6 +2,18 @@
 slug: desain-3d
 title: Desain 3D Rumah
 publishStatus: draft
+showOverview: true
+coverImage:
+  src: ../../assets/photos/ilustrasi-desain-rumah.webp
+  alt: Maket rumah dari karton di atas meja
+  caption: Studi bentuk hunian · Foto ilustrasi
+  kind: ilustrasi
+  permissionConfirmed: true
+  credit:
+    label: 'Daniel Miksha'
+    source: 'https://unsplash.com/photos/cardboard-architectural-model-of-house-l5v5F4zd95I'
+    license: 'Unsplash License'
+    licenseUrl: 'https://unsplash.com/license'
 featured: false
 createdAt: '2026-11-14T00:00:00+07:00'
 updatedAt: '2026-12-06T00:00:00+07:00'

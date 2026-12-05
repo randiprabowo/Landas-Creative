@@ -2,6 +2,16 @@
 
 Checkpoint terbaru **6 Desember 2026**. Pembaruan proposal terpasang dan diuji di workspace. Versi pembaruan menunggu deployment manual oleh pemilik.
 
+## Pelengkapan konten dan foto katalog
+
+- [x] Cocokkan isi proposal dengan website. Lengkapi daftar dokumen konsultasi, informasi lahan dan batas bidang, jenis hunian yang dapat dibahas, dan rincian pengalaman tim yang sebelumnya diringkas.
+- [x] Tampilkan ikhtisar enam layanan di beranda dan katalog. Lingkup dan alur kerja tersedia di katalog, termasuk sepuluh langkah pembangunan rumah. Sakelar ikhtisar dan gambar sampul dapat diubah dari CMS. Status enam rute detail tetap draft.
+- [x] Pilih dan optimalkan enam foto ilustrasi berlisensi. Simpan kredit kreator, sumber, dan lisensi di setiap entri layanan. Profil tim memakai inisial sampai foto anggota ditambahkan.
+- [x] Pemeriksaan tipe, 40 tes, build 9 halaman, serta audit 183 tautan, 28 aset, dan 14 rute tersembunyi lulus. Uji tambahan memastikan keenam foto termuat dan lingkup dapat dibuka dengan keyboard pada lebar 360, 768, dan 1440 px. Simpan ringkasan lewat CMS pada salinan terisolasi mempertahankan status draft, sakelar ikhtisar, dan atribusi gambar. [Audit build](verification/proposal-completion/build-audit.json)
+- [x] Regresi di Chrome meliputi 22 kelompok interaksi dan 45 kombinasi halaman/viewport. Sebanyak 32 audit axe selesai dengan nol pelanggaran. [Audit browser](verification/proposal-completion/browser-audit.json)
+- [ ] Pemilik menambahkan properti, proyek perusahaan, foto tim, email, alamat, cakupan wilayah, dan kontak resmi saat tersedia. Harga referensi dan aktivasi WhatsApp menunggu konfirmasi.
+- [ ] Pemilik meninjau pembaruan dan melakukan deployment manual.
+
 ## Pembaruan konten dari proposal 6 Desember 2026
 
 - [x] Telaah [dokumen HTML pemilik](<Update terbaru dari Landas Creative.html>) sebagai sumber konten. Ringkas profil, visi/misi, arah kerja, proses pembangunan, dan persiapan konsultasi ke data website. Pertahankan PRD dan DESIGN sebagai acuan awal.

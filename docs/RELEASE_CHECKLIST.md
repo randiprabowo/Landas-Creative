@@ -19,7 +19,8 @@ Versi workspace 6 Desember 2026 memuat pembaruan proposal dan sudah melalui QA l
 - [ ] Domain resmi, target hosting, pemilik akun, serta biaya bila ada sudah ditetapkan sesuai instruksi.
 - [ ] Kanal WhatsApp dikonfirmasi dan aktivasi diinstruksikan; nomor referensi belum dianggap final.
 - [ ] Area layanan/alamat bila ditampilkan benar. Email, media sosial, visi/misi boleh tetap kosong bila belum tersedia.
-- [ ] Tinjau lingkup dan prosedur dari proposal, lengkapi gambar berizin, serta konfirmasi publikasi enam layanan.
+- [x] Lengkapi ikhtisar, lingkup, langkah kerja, dan foto ilustrasi berlisensi untuk enam layanan.
+- [ ] Konfirmasi publikasi rute detail layanan.
 - [ ] Harga yang ditampilkan terkonfirmasi; bila belum tersedia, gunakan pesan informasi harga tanpa Rp0. Status properti dan peran pemasaran akurat.
 - [ ] Foto/proyek nyata, jenis render/foto, caption, alt, izin lokasi/gambar, dan logo yang dipakai benar.
 - [ ] Ketentuan kemitraan sesuai informasi resmi, tanpa janji komisi yang dibuat sendiri.

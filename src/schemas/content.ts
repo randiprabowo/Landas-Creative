@@ -55,10 +55,18 @@ export function createServiceSchema(image: SchemaContext['image'], reference: ty
   return z.object({
     ...common,
     category,
+    showOverview: z.boolean().default(false),
     scope: z.array(z.string().trim().min(1)).default([]),
     exclusions: z.array(z.string().trim().min(1)).default([]),
     steps: z.array(z.string().trim().min(1)).default([]),
-    coverImage: imageSchema(image).optional(),
+    coverImage: imageSchema(image).extend({
+      credit: z.object({
+        label: z.string().trim().min(1),
+        source: z.url({ protocol: /^https$/ }),
+        license: z.string().trim().min(1),
+        licenseUrl: z.url({ protocol: /^https$/ }),
+      }).optional(),
+    }).optional(),
     ...supplementalMedia,
     startingPrice: z.number().int().positive().max(Number.MAX_SAFE_INTEGER).optional(),
     priceUnit: z.string().trim().min(1).optional(),

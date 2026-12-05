@@ -15,6 +15,12 @@ const common: Field[] = [
 const category = select('category', 'Kategori pekerjaan', serviceCategories);
 const imageFields = [photo('src', 'Berkas gambar'), short('alt', 'Deskripsi aksesibel'),
   prose('caption', 'Keterangan gambar', false), kind, permission];
+const credit = group('credit', 'Atribusi gambar', [
+  short('label', 'Judul dan pembuat'),
+  { ...short('source', 'Tautan sumber'), pattern: ['^https://', 'Gunakan HTTPS.'] },
+  short('license', 'Nama lisensi'),
+  { ...short('licenseUrl', 'Tautan lisensi'), pattern: ['^https://', 'Gunakan HTTPS.'] },
+], false);
 const gallery: Field = { name: 'images', label: 'Galeri foto dan visualisasi', widget: 'list', required: false, fields: imageFields };
 const confirmed = toggle('priceConfirmed', 'Harga sudah dikonfirmasi oleh pemilik');
 const number = (name: string, label: string, min: number, required = false): Field =>
@@ -30,10 +36,12 @@ export const collections: EntryCollection[] = [
     name: 'services', label: 'Layanan', folder: 'src/content/services', create: true,
     format: 'yaml-frontmatter', extension: 'md', slug: '{{fields.slug}}',
     media_folder: '../../assets/photos', public_folder: '../../assets/photos',
-    fields: [...common, category, { name: 'body', label: 'Uraian layanan (Markdown)', widget: 'text', required: false,
+    fields: [...common, category, { ...toggle('showOverview', 'Tampilkan ikhtisar di beranda dan katalog'),
+      hint: 'Ikhtisar menampilkan judul, ringkasan, lingkup, langkah, dan sampul berizin. Halaman detail mengikuti status publikasi.' },
+      { name: 'body', label: 'Uraian layanan (Markdown)', widget: 'text', required: false,
       hint: 'Gunakan paragraf, daftar dan judul mulai ##. Masukkan gambar melalui kolom sampul.' },
       lines('scope', 'Lingkup pekerjaan'), lines('exclusions', 'Pengecualian'), lines('steps', 'Langkah pekerjaan'),
-      group('coverImage', 'Gambar sampul', imageFields, false), ...mediaFields, number('startingPrice', 'Harga mulai (Rp)', 1),
+      group('coverImage', 'Gambar sampul', [...imageFields, credit], false), ...mediaFields, number('startingPrice', 'Harga mulai (Rp)', 1),
       short('priceUnit', 'Satuan harga', false), prose('priceNote', 'Catatan harga', false), confirmed,
       relation('relatedProjectIds', 'Proyek terkait', 'projects', 'id')],
   },

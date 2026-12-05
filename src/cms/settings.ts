@@ -51,7 +51,8 @@ export const settings = [
   ]),
   settingsFile('contact', 'Halaman kontak, kemitraan dan formulir', [
     group('contact', 'Kontak', [...heading, short('informationTitle', 'Judul informasi'), prose('introduction', 'Petunjuk konsultasi'), prose('pendingNotice', 'Pesan kontak belum aktif'),
-      prose('areaEmpty', 'Pesan area belum tersedia'), short('formTitle', 'Judul formulir'), lines('preparation', 'Informasi awal proyek')]),
+      prose('areaEmpty', 'Pesan area belum tersedia'), short('formTitle', 'Judul formulir'), lines('preparation', 'Informasi awal proyek'),
+      lines('projectDocuments', 'Dokumen yang dibahas saat penawaran')]),
     group('partnership', 'Kemitraan', [...heading, short('informationTitle', 'Judul informasi'), prose('introduction', 'Keterangan'),
       prose('terms', 'Ketentuan resmi yang sudah disetujui', false), prose('termsPending', 'Pesan saat ketentuan belum tersedia'),
       lines('preparation', 'Yang bisa disiapkan', true), short('formTitle', 'Judul formulir')]),

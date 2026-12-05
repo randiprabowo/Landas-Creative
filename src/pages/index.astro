@@ -13,7 +13,7 @@ import { home, heroImage } from '../data/home';
 import { catalogRoutes, detailHref } from '../data/navigation';
 import { getPublishedContent } from '../utils/content';
 
-const { services, properties: allProperties, projects: allProjects } = await getPublishedContent();
+const { serviceOverviews: services, properties: allProperties, projects: allProjects } = await getPublishedContent();
 const properties = allProperties.filter((entry) => entry.data.featured).slice(0, 3);
 const projects = allProjects.filter((entry) => entry.data.featured).slice(0, 3);
 ---
@@ -43,7 +43,7 @@ const projects = allProjects.filter((entry) => entry.data.featured).slice(0, 3);
   <section class="services section" id="layanan" aria-labelledby="services-heading">
     <div class="container">
       <SectionHeading id="services-heading" {...home.services} />
-      {services.length > 0 ? <div class="card-grid">{services.map(({ data }) => <ServiceCard data={data} href={detailHref('services', data.slug)} />)}</div> : <div class="service-empty"><div class="empty-icon" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 32V8h17l7 7v17zM25 8v8h7M14 22h12m-12 5h8"/></svg></div><div><h3>{home.services.emptyTitle}</h3><p>{home.services.emptyDescription}</p><a class="text-action" href="#cara-kerja">{home.services.emptyActionLabel} <span aria-hidden="true">↗</span></a></div></div>}
+      {services.length > 0 ? <div class="card-grid">{services.map(({ data }) => <ServiceCard data={data} overview="teaser" href={data.publishStatus === 'published' ? detailHref('services', data.slug) : `/layanan#${data.slug}`} />)}</div> : <div class="service-empty"><div class="empty-icon" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 32V8h17l7 7v17zM25 8v8h7M14 22h12m-12 5h8"/></svg></div><div><h3>{home.services.emptyTitle}</h3><p>{home.services.emptyDescription}</p><a class="text-action" href="#cara-kerja">{home.services.emptyActionLabel} <span aria-hidden="true">↗</span></a></div></div>}
     </div>
   </section>
 

@@ -16,7 +16,7 @@ const cover = data.coverImage?.permissionConfirmed ? data.coverImage : undefined
 {visible && <>
   <div class="detail-columns">
     <div>
-      <div class="service-cover"><ContentImage src={cover?.src} alt={cover?.alt ?? data.title} kind={cover?.kind} caption={cover?.caption} ratio="3 / 2" priority /></div>
+      <div class="service-cover"><ContentImage src={cover?.src} alt={cover?.alt ?? data.title} kind={cover?.kind} caption={cover?.caption} credit={cover?.credit} ratio="3 / 2" priority /></div>
       {(data.video?.permissionConfirmed || data.model?.permissionConfirmed) && <SupplementalMedia id="service-media" video={data.video} model={data.model} />}
       <section class="detail-section" aria-labelledby="service-overview"><h2 id="service-overview">Tentang layanan</h2><div class="prose"><slot /></div></section>
       {data.scope.length > 0 && <section class="detail-section" aria-labelledby="service-scope"><h2 id="service-scope">Lingkup pekerjaan</h2><ul class="detail-list">{data.scope.map((item) => <li>{item}</li>)}</ul></section>}

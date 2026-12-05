@@ -2,6 +2,18 @@
 slug: sumur-bor
 title: Sumur Bor
 publishStatus: draft
+showOverview: true
+coverImage:
+  src: ../../assets/photos/ilustrasi-sumur-bor.webp
+  alt: Truk dengan perangkat pengeboran sumur
+  caption: Alat pengeboran sumur · Foto ilustrasi yang dipotong dan diperkecil
+  kind: ilustrasi
+  permissionConfirmed: true
+  credit:
+    label: 'Water well drilling rig — Mcfly05'
+    source: 'https://commons.wikimedia.org/wiki/File:Water_well_drilling_rig.jpg'
+    license: 'CC BY-SA 4.0'
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/'
 featured: false
 createdAt: '2026-11-14T00:00:00+07:00'
 updatedAt: '2026-12-06T00:00:00+07:00'

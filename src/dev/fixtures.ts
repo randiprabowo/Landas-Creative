@@ -16,7 +16,7 @@ const serviceNames = [
 export const demoServices: CollectionEntry<'services'>['data'][] = serviceNames.map(([category, title]) => ({
   ...metadata, category, slug: `demo-${category}`, title: `DEMO — ${title}`,
   summary: 'Contoh susunan kartu untuk meninjau ikon, judul, ringkasan, dan ruang antarelemen. Bukan penawaran.',
-  scope: [], exclusions: [], steps: [], priceNote: '', priceConfirmed: false, relatedProjectIds: [],
+  scope: [], exclusions: [], steps: [], priceNote: '', priceConfirmed: false, relatedProjectIds: [], showOverview: false,
 }));
 
 export const demoProperties: CollectionEntry<'properties'>['data'][] = ['tersedia', 'terjual'].map((availability, index) => ({

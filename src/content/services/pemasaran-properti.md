@@ -2,6 +2,18 @@
 slug: pemasaran-properti
 title: Pemasaran Properti
 publishStatus: draft
+showOverview: true
+coverImage:
+  src: ../../assets/photos/ilustrasi-pemasaran-properti.webp
+  alt: Deretan rumah di sepanjang jalan kawasan perumahan
+  caption: Kawasan hunian · Foto ilustrasi
+  kind: ilustrasi
+  permissionConfirmed: true
+  credit:
+    label: 'Habib Ilmi'
+    source: 'https://unsplash.com/photos/rows-of-houses-line-a-long-straight-street-bmsnqHfLtdI'
+    license: 'Unsplash License'
+    licenseUrl: 'https://unsplash.com/license'
 featured: false
 createdAt: '2026-11-14T00:00:00+07:00'
 updatedAt: '2026-12-06T00:00:00+07:00'

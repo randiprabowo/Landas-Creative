@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-05T18:49:30.169Z",
+  "pages": [
+    {
+      "path": "/404",
+      "status": 200,
+      "title": "Halaman tidak ditemukan | Landas Creative",
+      "description": "Halaman yang Anda cari tidak ditemukan. Kembali ke beranda Landas Creative."
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "title": "Landas Creative | Foundations &amp; Growth",
+      "description": "Landas Creative menyediakan layanan pembangunan rumah, desain 3D, sumur bor, atap spandek dan baja ringan, pemasaran properti, serta pembuatan website dan aplikasi."
+    },
+    {
+      "path": "/kemitraan",
+      "status": 200,
+      "title": "Kemitraan | Landas Creative",
+      "description": "Tertarik bergabung sebagai agen pemasaran? Sampaikan minat Anda untuk mengenal peluang kemitraan bersama Landas Creative."
+    },
+    {
+      "path": "/kontak",
+      "status": 200,
+      "title": "Kontak | Landas Creative",
+      "description": "Siapkan kebutuhan, lokasi, dan hal yang ingin Anda diskusikan agar percakapan berikutnya lebih terarah."
+    },
+    {
+      "path": "/layanan",
+      "status": 200,
+      "title": "Layanan | Landas Creative",
+      "description": "Kenali layanan pembangunan rumah, sumur bor, atap baja ringan, desain 3D, pemasaran properti, serta website dan aplikasi."
+    },
+    {
+      "path": "/portofolio",
+      "status": 200,
+      "title": "Portofolio | Landas Creative",
+      "description": "Lingkup dan dokumentasi proyek Landas Creative. Foto pekerjaan dan visualisasi dibedakan agar konteksnya jelas."
+    },
+    {
+      "path": "/privasi",
+      "status": 200,
+      "title": "Privasi | Landas Creative",
+      "description": "Penjelasan penggunaan formulir penyusun pesan dan tautan ke layanan pihak ketiga pada website Landas Creative."
+    },
+    {
+      "path": "/properti",
+      "status": 200,
+      "title": "Properti | Landas Creative",
+      "description": "Pilihan rumah dan ruko dengan informasi lokasi, spesifikasi, harga, dan status ketersediaan."
+    },
+    {
+      "path": "/tentang",
+      "status": 200,
+      "title": "Tentang Kami | Landas Creative",
+      "description": "Landas Creative membantu klien merencanakan dan mengelola pekerjaan konstruksi, properti, serta pengembangan website dan aplikasi."
+    }
+  ],
+  "internalLinks": 183,
+  "assets": [
+    {
+      "path": "/_astro/logo-lnds.Dogt8Q91_sClrl.png",
+      "status": 200
+    },
+    {
+      "path": "/_astro/BaseLayout.ZwAvinZT.css",
+      "status": 200
+    },
+    {
+      "path": "/_astro/logo-lnds.Dogt8Q91_2vJBbf.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/logo-lnds.Dogt8Q91_Z1hKE7B.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/logo-lnds.Dogt8Q91_lK4do.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/logo-lnds.Dogt8Q91_Z1YHLIQ.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/index.Tm53EOhL.css",
+      "status": 200
+    },
+    {
+      "path": "/_astro/architecture.BBflvIBA_Z1YGs10.svg",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-atap.Ce-0joND_ZXYSYD.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-desain-rumah.CYEYvMFt_Et7bO.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-pemasaran-properti.Dv9aAQm3_ZOcRcx.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-pembangunan-rumah.DDvboiId_ZXanVW.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-sumur-bor.BAfBBTGh_Z1vca28.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-website.BpE1Nmlt_HOajK.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/architecture.BBflvIBA_1Vpt3x.svg",
+      "status": 200
+    },
+    {
+      "path": "/_astro/architecture.BBflvIBA_Z2am314.svg",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-atap.Ce-0joND_Z1uUESh.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-atap.Ce-0joND_1Lzg4d.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-desain-rumah.CYEYvMFt_25hbLB.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-desain-rumah.CYEYvMFt_ZOBgNP.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-pemasaran-properti.Dv9aAQm3_Z15SKya.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-pemasaran-properti.Dv9aAQm3_Z27EK0R.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-pembangunan-rumah.DDvboiId_2qt3Ve.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-pembangunan-rumah.DDvboiId_Z3FlHn.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-sumur-bor.BAfBBTGh_1Vd5m.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-sumur-bor.BAfBBTGh_fgix6.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-website.BpE1Nmlt_jj4eC.webp",
+      "status": 200
+    },
+    {
+      "path": "/_astro/ilustrasi-website.BpE1Nmlt_Z1njFQI.webp",
+      "status": 200
+    }
+  ],
+  "hiddenRoutes": [
+    {
+      "path": "/_preview/kartu",
+      "status": 404
+    },
+    {
+      "path": "/_preview/interaksi",
+      "status": 404
+    },
+    {
+      "path": "/_preview/detail/layanan",
+      "status": 404
+    },
+    {
+      "path": "/_preview/detail/properti",
+      "status": 404
+    },
+    {
+      "path": "/_preview/detail/properti-terjual",
+      "status": 404
+    },
+    {
+      "path": "/_preview/detail/proyek",
+      "status": 404
+    },
+    {
+      "path": "/properti/tidak-ada",
+      "status": 404
+    },
+    {
+      "path": "/portofolio/tidak-ada",
+      "status": 404
+    },
+    {
+      "path": "/layanan/atap-spandek-baja-ringan",
+      "status": 404
+    },
+    {
+      "path": "/layanan/desain-3d",
+      "status": 404
+    },
+    {
+      "path": "/layanan/pemasaran-properti",
+      "status": 404
+    },
+    {
+      "path": "/layanan/pembangunan-rumah",
+      "status": 404
+    },
+    {
+      "path": "/layanan/sumur-bor",
+      "status": 404
+    },
+    {
+      "path": "/layanan/website-aplikasi",
+      "status": 404
+    }
+  ],
+  "issues": [],
+  "leaks": [],
+  "budgets": {
+    "homeRawUpperBoundBytesIncludingAllImageVariants": 747735,
+    "homeApplicationJsGzipEstimateBytes": 515,
+    "transferLimitBytes": 1500000,
+    "jsLimitBytes": 50000,
+    "note": "Batas atas raw memakai seluruh varian srcset, bukan pengukuran transfer field. Ukuran JavaScript adalah estimasi gzip."
+  },
+  "sourceHashes": {
+    "docs/PRD_Landas_Creative.md": "c57091929956830b5068ad946c8106c2f07286447aafc54ffa36055ab295b956",
+    "docs/DESIGN_Landas_Creative.md": "eed7bb4b8f83e059bd3f3f34c5690076f628a345a8d9b4ffcb11e895973730b5",
+    "src/data/site.json": "3407405b38860215d1d1579755e146af1e78db814ee362a541a57edf90ecfce1"
+  },
+  "indexing": {
+    "enabled": false,
+    "robots": "User-agent: *\nDisallow: /\n",
+    "sitemapEntries": 0
+  }
+}

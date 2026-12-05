@@ -2,6 +2,18 @@
 slug: pembangunan-rumah
 title: Pembangunan Rumah
 publishStatus: draft
+showOverview: true
+coverImage:
+  src: ../../assets/photos/ilustrasi-pembangunan-rumah.webp
+  alt: Rumah bata dengan atap logam pada tahap akhir pembangunan
+  caption: Konstruksi rumah · Foto ilustrasi
+  kind: ilustrasi
+  permissionConfirmed: true
+  credit:
+    label: 'Divaris Shirichena'
+    source: 'https://unsplash.com/photos/brick-house-with-metal-roof-k2EOl2rI208'
+    license: 'Unsplash License'
+    licenseUrl: 'https://unsplash.com/license'
 featured: false
 createdAt: '2026-11-14T00:00:00+07:00'
 updatedAt: '2026-12-06T00:00:00+07:00'

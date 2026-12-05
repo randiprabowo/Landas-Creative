@@ -2,6 +2,18 @@
 slug: website-aplikasi
 title: Website & Aplikasi
 publishStatus: draft
+showOverview: true
+coverImage:
+  src: ../../assets/photos/ilustrasi-website.webp
+  alt: Laptop menampilkan kode di atas meja kerja
+  caption: Pengembangan aplikasi · Foto ilustrasi
+  kind: ilustrasi
+  permissionConfirmed: true
+  credit:
+    label: 'Nat'
+    source: 'https://unsplash.com/photos/laptop-with-code-on-dark-desk-3JTi3cg1s0Y'
+    license: 'Unsplash License'
+    licenseUrl: 'https://unsplash.com/license'
 featured: false
 createdAt: '2026-12-06T00:00:00+07:00'
 updatedAt: '2026-12-06T00:00:00+07:00'

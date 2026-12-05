@@ -1,24 +1,44 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import ServiceIcon from './ServiceIcon.astro';
+import ContentImage from './ContentImage.astro';
 import { formatPrice } from '../utils/format';
-interface Props { data: CollectionEntry<'services'>['data']; href?: string; demo?: boolean; }
-const { data, href, demo = false } = Astro.props;
+interface Props { data: CollectionEntry<'services'>['data']; href?: string; demo?: boolean; overview?: 'teaser' | 'catalog'; }
+const { data, href, demo = false, overview } = Astro.props;
 const isDemo = import.meta.env.DEV && demo;
-const visible = data.publishStatus === 'published' || isDemo;
+const published = data.publishStatus === 'published';
+const visible = published || isDemo || Boolean(overview && data.showOverview && data.summary);
+const cover = data.coverImage?.permissionConfirmed ? data.coverImage : undefined;
 ---
-{visible && <article class="service-card">
+{visible && <article class="service-card" id={overview === 'catalog' ? data.slug : undefined}>
+  {cover && <div class="service-cover"><ContentImage src={cover.src} alt={cover.alt} kind={cover.kind} caption={cover.caption} credit={cover.credit} ratio="3 / 2" sizes="(min-width: 1024px) 30vw, (min-width: 768px) 46vw, 92vw" /></div>}
+  <div class="service-body">
   {isDemo && <span class="demo-label">DEMO · Pratinjau desain</span>}
-  <ServiceIcon category={data.category} />
-  <h3>{data.title}</h3>
+  {!cover && <ServiceIcon category={data.category} />}
+  <h3 class:list={{ 'with-image': cover }}>{data.title}</h3>
   <p class="summary">{data.summary}</p>
-  {data.startingPrice !== undefined && data.priceConfirmed && <div class="price"><p>Mulai dari <strong>{formatPrice(data.startingPrice)}</strong>{data.priceUnit && `/${data.priceUnit}`}</p><small>{data.priceNote || 'Biaya akhir menyesuaikan ukuran, spesifikasi, kondisi lokasi, dan lingkup pekerjaan.'}</small></div>}
-  {href ? <a class="card-link" href={href}>Lihat Layanan <span aria-hidden="true">↗</span><span class="sr-only"> {data.title}</span></a> : <p class="card-pending">Rincian layanan sedang disiapkan.</p>}
+  {overview === 'catalog' && !published && (data.scope.length > 0 || data.steps.length > 0) && <details>
+    <summary>Lingkup dan alur kerja<span class="sr-only"> {data.title}</span></summary>
+    {data.scope.length > 0 && <ul>{data.scope.map((item) => <li>{item}</li>)}</ul>}
+    {data.steps.length > 0 && <ol>{data.steps.map((item) => <li>{item}</li>)}</ol>}
+  </details>}
+  {(published || isDemo) && data.startingPrice !== undefined && data.priceConfirmed && <div class="price"><p>Mulai dari <strong>{formatPrice(data.startingPrice)}</strong>{data.priceUnit && `/${data.priceUnit}`}</p><small>{data.priceNote || 'Biaya akhir menyesuaikan ukuran, spesifikasi, kondisi lokasi, dan lingkup pekerjaan.'}</small></div>}
+  {href && <a class="card-link" href={href}>{overview === 'teaser' && !published ? 'Lihat Lingkup Layanan' : 'Lihat Layanan'} <span aria-hidden="true">↗</span><span class="sr-only"> {data.title}</span></a>}
+  {!href && overview === 'catalog' && <a class="card-link" href="/kontak#pesan">Siapkan konsultasi <span aria-hidden="true">↗</span><span class="sr-only"> {data.title}</span></a>}
+  {!href && !overview && <p class="card-pending">Rincian layanan sedang disiapkan.</p>}
+  </div>
 </article>}
 <style>
-  .service-card { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; padding: var(--space-8); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-card); }
+  .service-card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-card); scroll-margin-top: 7rem; }
+  .service-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: clamp(1.25rem, 2.3vw, 2rem); }
+  .service-cover :global(figcaption) { padding-inline: clamp(1.25rem, 2.3vw, 2rem); }
   h3 { margin-block: var(--space-6) var(--space-3); }
+  h3.with-image { margin-top: 0; }
   .summary { color: var(--color-muted); margin-bottom: var(--space-6); }
+  details { width: 100%; margin-bottom: var(--space-3); border-top: 1px solid var(--color-border); }
+  summary { padding-block: var(--space-3); min-height: 44px; cursor: pointer; color: var(--color-brand); font-weight: 600; }
+  ul, ol { padding-inline-start: var(--space-6); margin-block: var(--space-2) var(--space-3); }
+  li + li { margin-top: var(--space-2); }
   .price { margin-bottom: var(--space-6); }
   .price p { margin-bottom: var(--space-2); }
   .price small { color: var(--color-muted); }

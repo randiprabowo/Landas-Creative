@@ -28,8 +28,17 @@ const contexts: MessageContext[] = [
         <h3>Yang bisa Anda siapkan</h3>
         <ul>{copy.preparation.map((item) => <li>{item}</li>)}</ul>
       </div>}
+      {copy.projectDocuments.length > 0 && <details class="project-documents">
+        <summary>Dokumen untuk tahap penawaran dan pelaksanaan</summary>
+        <ul>{copy.projectDocuments.map((item) => <li>{item}</li>)}</ul>
+        <p>{contactCopy.form.privacyNotice}</p>
+      </details>}
       <a class="contact-alternative" href="/kemitraan">Ingin membahas kemitraan? ↗</a>
     </section>
     <MessageForm contexts={contexts} />
   </div>
 </CatalogLayout>
+<style>
+  .project-documents { margin-block: var(--space-4); border-block: 1px solid var(--color-border); }
+  summary { padding-block: var(--space-3); cursor: pointer; color: var(--color-brand); font-weight: 600; }
+</style>
