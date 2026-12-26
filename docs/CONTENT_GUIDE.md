@@ -16,7 +16,7 @@ CMS menulis berkas yang sama dengan alur penyuntingan manual di bawah. Definisi 
 
 | Isi yang ingin diubah | Berkas | Catatan |
 | --- | --- | --- |
-| Nama, tagline, logo, kontak, wilayah, media sosial, domain | `src/data/site.json` | Isi hanya data yang sudah disetujui. Nomor referensi masih `whatsappConfirmed: false`. |
+| Nama, tagline, logo, kontak, wilayah, media sosial, domain | `src/data/site.json` | Isi hanya data yang sudah disetujui. WhatsApp admin telah diaktifkan; wilayah layanan dan domain belum diisi. |
 | Seluruh copy beranda | `src/data/home.json` | Hero, pengantar, arah kerja, judul section, lima langkah ringkas, kemitraan, CTA, pesan kosong, deskripsi footer. |
 | Copy katalog, profil Tentang, dan pesan detail | `src/data/pages.json` | Pengantar/empty state tiga katalog, profil, visi/misi opsional, dan catatan biaya/kontak. |
 | Copy kontak, kemitraan, ketentuan opsional, dan penjelasan form | `src/data/contact.json` | `partnership.terms` tetap null sampai teks resmi disetujui. Validasi di `contact.ts`. |
@@ -47,13 +47,13 @@ Tombol utama hero dan CTA penutup membuka `/kontak#pesan`. Tombol Jelajahi Prope
 
 1. Di **Layanan**, buka entri yang ingin diubah. Sakelar **Tampilkan ikhtisar di beranda dan katalog** memakai judul, ringkasan, lingkup, langkah kerja, serta gambar sampul yang izinnya sudah dikonfirmasi. Saat detail masih draft, pengunjung dapat membuka lingkup dan langkah di katalog. Uraian Markdown, harga, dan rute detail menunggu publikasi.
 2. Untuk mengganti foto, buka **Gambar sampul**, pilih atau unggah gambar, lalu isi deskripsi aksesibel, jenis, keterangan, dan izin. Perbarui **Atribusi gambar** sesuai berkas baru. Hapus atribusi lama jika tidak lagi berlaku.
-3. Enam foto ilustrasi tersimpan di `src/assets/photos/`. Kolom atribusi tiap layanan memuat kreator, sumber, dan lisensi. Foto pengeboran oleh Mcfly05 dipotong, diperkecil, dan dikonversi ke WebP dengan lisensi CC BY-SA 4.0. Lima foto lainnya menggunakan Unsplash License. [Sumber foto pengeboran](https://commons.wikimedia.org/wiki/File:Water_well_drilling_rig.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Unsplash License](https://unsplash.com/license)
+3. Enam gambar sampul dari pemilik tersimpan di `src/assets/photos/` sebagai WebP 1200 × 1200 px. Sampul ditampilkan persegi agar seluruh gambar terlihat pada desktop, tablet, dan HP. Pastikan hak penggunaan gambar dan lengkapi atribusi jika diperlukan.
 
 ## Mengisi identitas dan kontak
 
 - Nama perusahaan tetap **Landas Creative**, identitas logo **LNDS**, tagline **Foundations & Growth**.
-- Nomor pada PRD adalah referensi **belum dikonfirmasi**, bukan kontak final. Pertahankan `whatsappConfirmed: false` sampai pengguna mengonfirmasi nomor serta meminta aktivasi. Format nantinya internasional tanpa `+` atau spasi, diawali `62`.
-- Tahap 4 menyediakan `src/utils/whatsapp.ts` dan `MessageForm.astro`. Hanya `verifiedWhatsappNumber` diteruskan ke browser. Bila belum dikonfirmasi, nomor referensi tidak dimasukkan ke HTML/JS produksi dan tombol **Lanjut ke WhatsApp** disabled dengan penjelasan; **Pratinjau Pesan** tetap dapat dipakai. Setelah pemilik mengonfirmasi nomor dan menginstruksikan aktivasi, perbarui nomor/flag, check/build ulang, lalu uji alih ke WhatsApp secara manual pada HP/desktop. Belum ada pengujian alih eksternal pada tahap ini.
+- Nomor WhatsApp admin yang diberikan pemilik telah diaktifkan di `site.json`. Gunakan format internasional tanpa `+` atau spasi, diawali `62`. Saat mengganti nomor, pastikan pemilik menyetujui nomor dan aktivasinya.
+- `src/utils/whatsapp.ts` dan `MessageForm.astro` menggunakan hanya nomor yang terkonfirmasi. **Lanjut ke WhatsApp** membuka pesan untuk diperiksa dan dikirim sendiri oleh pengunjung. Uji alih WhatsApp secara manual pada HP/desktop sebelum rilis. Formulir DEMO tetap menonaktifkan WhatsApp.
 - `email`, `publicAddress`, `serviceAreas`, dan `socialLinks` yang diisi dapat muncul di footer. Karena itu isi hanya setelah disetujui pemilik. Pertahankan `null`/`[]` bila belum tersedia. Tautan sosial harus HTTPS.
 - `site.logo` adalah path aset lokal `src/assets/brand/logo-lnds.png`, PNG transparan dari proposal. Ubah melalui **Identitas, kontak dan SEO** untuk memperbarui logo yang digunakan halaman Tentang dan footer.
 - Atur pengindeksan melalui **Identitas, kontak dan SEO** setelah domain resmi ditetapkan dan pemilik menyetujui pengindeksan.
@@ -214,7 +214,7 @@ Perubahan lokal tidak otomatis menjadi website live. Deployment tetap memerlukan
 - [ ] Logo transparan/SVG resmi untuk header.
 - [ ] Foto hero asli berizin, alt, caption, dan jenis media.
 - [ ] Konfirmasi harga dan instruksi publikasi detail enam layanan. Ikhtisar memakai foto ilustrasi berlisensi yang bisa diganti lewat CMS.
-- [ ] Konfirmasi nomor WhatsApp dan kanal kontak lain.
+- [x] Isi WhatsApp admin, email, alamat kantor, dan Instagram sesuai informasi pemilik.
 - [ ] Alamat/area layanan serta domain yang disetujui.
 - [ ] Harga dan syarat paket yang boleh ditampilkan; jangan menganggap harga brosur final.
 - [ ] Properti nyata beserta status terbaru dan peran pemasaran.

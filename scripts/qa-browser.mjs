@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright-core';
 import AxeBuilder from '@axe-core/playwright';
 
 const dev = process.env.QA_DEV_URL ?? 'http://127.0.0.1:4322';
 const production = process.env.QA_PRODUCTION_URL ?? 'http://127.0.0.1:4323';
+const site = JSON.parse(await readFile(new URL('../src/data/site.json', import.meta.url), 'utf8'));
 for (const value of [dev, production]) assert.ok(['localhost', '127.0.0.1', '[::1]'].includes(new URL(value).hostname), 'QA hanya untuk server lokal.');
 const output = process.env.QA_OUTPUT_DIR ?? 'docs/verification/stage-5';
 await mkdir(output, { recursive: true });
@@ -127,6 +128,23 @@ try {
   await page.locator('textarea').fill('DEMO — minat kemitraan');
   await page.getByRole('button', { name: 'Pratinjau Pesan', exact: true }).click();
   assert.match(await page.locator('[data-message-text]').innerText(), /kemitraan agen pemasaran/); record('partnership message');
+  await page.goto(`${production}/kontak`);
+  const whatsappButton = page.getByRole('button', { name: 'Lanjut ke WhatsApp' });
+  if (site.whatsappConfirmed && site.whatsappNumber) {
+    assert.equal(await whatsappButton.isEnabled(), true);
+    await fillMessage();
+    const request = page.waitForRequest((item) => item.url().startsWith('https://wa.me/'));
+    await page.route('https://wa.me/**', (route) => route.abort());
+    await whatsappButton.click();
+    const url = new URL((await request).url());
+    assert.equal(url.pathname, `/${site.whatsappNumber}`);
+    assert.match(url.searchParams.get('text'), /DEMO — rencana & pertanyaan \+ kebutuhan\./);
+    await page.unroute('https://wa.me/**');
+    record('confirmed WhatsApp handoff intercepted without sending');
+  } else {
+    assert.equal(await whatsappButton.isDisabled(), true);
+    record('unconfirmed WhatsApp disabled in production');
+  }
   const productionPaths = ['/', '/layanan', '/properti', '/portofolio', '/tentang', '/kontak', '/kemitraan', '/privasi', '/tidak-ditemukan'];
   const devPaths = ['/_preview/kartu', '/_preview/interaksi', '/_preview/detail/layanan', '/_preview/detail/properti', '/_preview/detail/properti-terjual', '/_preview/detail/proyek'];
   for (const [origin, paths] of [[production, productionPaths], [dev, devPaths]]) {
@@ -136,6 +154,13 @@ try {
         await page.goto(origin + path); await settleImages();
         const metrics = await page.evaluate(() => ({ client: document.documentElement.clientWidth, scroll: document.documentElement.scrollWidth, h1: document.querySelectorAll('h1').length, title: document.title }));
         report.responsive.push({ path, width, ...metrics }); assert.equal(metrics.scroll, metrics.client, `Overflow ${path} @ ${width}`); assert.equal(metrics.h1, 1);
+        if (origin === production && (path === '/' || path === '/layanan')) {
+          for (const frame of await page.locator('.service-cover .image-frame').all()) {
+            const image = await frame.locator('img').evaluate((el) => ({ width: el.naturalWidth, height: el.naturalHeight }));
+            const box = await frame.boundingBox();
+            assert.ok(image.width > 0 && image.height > 0 && box && Math.abs(box.width - box.height) < 1, `Sampul persegi harus dimuat: ${path} @ ${width}`);
+          }
+        }
         if (origin === production && path === '/properti') {
           const centers = await page.locator('.breadcrumb a, .breadcrumb .separator, .breadcrumb [aria-current]').evaluateAll((items) => items.map((item) => {
             const range = document.createRange();

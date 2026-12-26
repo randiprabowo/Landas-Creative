@@ -59,7 +59,7 @@ Rujukan: [deployment statis Astro](https://docs.astro.build/en/guides/deploy/) d
 ## Tiga jenis hasil kerja
 
 1. **Development**: `npm run dev`; memiliki route DEMO. Hanya untuk pengerjaan lokal, tidak menjadi materi upload.
-2. **Build review**: `npm run build`/snapshot; berisi konten published saja, saat ini noindex, katalog kosong, dan kontak nonaktif. Boleh ditinjau lokal; status ini tidak menyatakan MVP bisnis siap diluncurkan.
+2. **Build review**: `npm run build`/snapshot; berisi konten published dan ikhtisar layanan yang diaktifkan, saat ini noindex dengan katalog properti/proyek kosong. WhatsApp admin telah diaktifkan di konfigurasi lokal. Status ini tidak menyatakan MVP bisnis siap diluncurkan.
 3. **Rilis disetujui**: hasil build yang sama persis dengan versi yang diperiksa setelah data/domain/kanal resmi dan instruksi publikasi tersedia. Tidak dibuat atau dipublikasikan secara otomatis oleh skrip.
 
 Git menyediakan riwayat perubahan sumber. Simpan cadangan sumber dan bukti persetujuan sebelum perubahan besar.
@@ -69,7 +69,7 @@ Git menyediakan riwayat perubahan sumber. Simpan cadangan sumber dan bukti perse
 Ikuti [CONTENT_GUIDE.md](CONTENT_GUIDE.md) untuk pengisian/pembaruan. Tidak mengubah `publishStatus`, `whatsappConfirmed`, atau `indexingEnabled` tanpa instruksi yang sesuai.
 
 - Pengisian `siteUrl` saja tidak mengaktifkan canonical/indexing. Setelah domain dan indexing diinstruksikan, konfigurasi yang sama membangun canonical, URL OG, schema, robots, dan sitemap.
-- Kontak masih nonaktif; nomor referensi tidak menjadi kontak final. Uji alih WhatsApp HP/desktop setelah konfirmasi/aktivasi diinstruksikan, tanpa menganggap tautan terbuka berarti pesan terkirim.
+- WhatsApp admin telah diaktifkan sesuai konfirmasi pemilik. Uji alih WhatsApp pada HP/desktop, tanpa menganggap tautan terbuka berarti pesan terkirim.
 - Harga boleh tidak tersedia; jangan mengisi nol atau menyalin nilai brosur yang belum disetujui.
 - Properti/proyek kosong diperbolehkan dengan empty state sesuai PRD. Kelengkapan lima layanan dan ketentuan kemitraan masih tercatat untuk penerimaan lingkup bisnis.
 - Foto final, logo resmi transparan, izin lokasi/gambar, serta informasi legal/bisnis tidak boleh diasumsikan dari ilustrasi atau DEMO.
@@ -80,7 +80,7 @@ Ikuti [CONTENT_GUIDE.md](CONTENT_GUIDE.md) untuk pengisian/pembaruan. Tidak meng
 npm run release:check
 ```
 
-Perintah ini hanya membaca data, menulis `docs/verification/stage-6/readiness.json`, dan menampilkan kekurangan yang dapat dideteksi dari konfigurasi/konten. **Exit 1 pada kondisi sekarang memang diharapkan**: domain, indexing, WhatsApp, area, layanan published, dan ketentuan kemitraan belum lengkap. Ini bukan error build dan tidak menghalangi snapshot review lokal.
+Perintah ini hanya membaca data, menulis `docs/verification/stage-6/readiness.json`, dan menampilkan kekurangan yang dapat dideteksi dari konfigurasi/konten. **Exit 1 pada kondisi sekarang memang diharapkan**: domain, indexing, area, layanan published, dan ketentuan kemitraan belum lengkap. Ini bukan error build dan tidak menghalangi snapshot review lokal.
 
 Pemeriksa memakai metadata frontmatter inline biasa (termasuk kutip/comment), bukan pengganti parser/schema Astro. `check`/build tetap memvalidasi konten sebenarnya. Bila seluruh indikator otomatis terisi, status hanya `manual-review-required`, tidak pernah menyetujui deployment. Selesaikan [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) beserta pemeriksaan bisnis/aksesibilitas sebelum peluncuran.
 

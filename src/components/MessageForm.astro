@@ -4,13 +4,14 @@ import { categoryLabels } from '../data/labels';
 import { contactCopy } from '../data/contact';
 import type { MessageContext } from '../utils/whatsapp';
 import '../styles/forms.css';
-interface Props { partnership?: boolean; contexts?: MessageContext[]; }
-const { partnership = false, contexts = [] } = Astro.props;
+interface Props { partnership?: boolean; contexts?: MessageContext[]; disableWhatsapp?: boolean; }
+const { partnership = false, contexts = [], disableWhatsapp = false } = Astro.props;
 const copy = contactCopy.form;
+const whatsappNumber = disableWhatsapp ? null : verifiedWhatsappNumber;
 ---
-<section class="message-section" id="pesan" aria-labelledby="message-title" data-message-composer data-whatsapp-number={verifiedWhatsappNumber ?? undefined} data-partnership={String(partnership)}>
+<section class="message-section" id="pesan" aria-labelledby="message-title" data-message-composer data-whatsapp-number={whatsappNumber ?? undefined} data-partnership={String(partnership)}>
   <h2 id="message-title">{partnership ? contactCopy.partnership.formTitle : contactCopy.contact.formTitle}</h2>
-  {!verifiedWhatsappNumber && <p class="contact-pending">{contactCopy.contact.pendingNotice}</p>}
+  {!whatsappNumber && <p class="contact-pending">{contactCopy.contact.pendingNotice}</p>}
   <noscript><p>Aktifkan JavaScript untuk menyusun pesan di browser. Formulir ini tidak mengirim isian ke server.</p></noscript>
   <form class="message-form form-grid form-grid--two" data-message-form hidden novalidate>
     <div class="field"><label for="message-name">Nama <span aria-hidden="true">*</span></label><input id="message-name" name="name" autocomplete="name" required maxlength="80" aria-describedby="message-name-error" /><p id="message-name-error" class="field-error" data-field-error="name" hidden></p></div>
@@ -25,8 +26,8 @@ const copy = contactCopy.form;
       <p class="field-help">{copy.privacyNotice} <a href="/privasi">Baca privasi</a>.</p>
       <p class="field-help" id="message-handoff">{copy.handoffNotice}</p>
     </div>
-    <div class="form-actions field--wide"><button class="button button--secondary" type="button" data-message-preview>{copy.previewLabel}</button><button class="button" type="submit" disabled={!verifiedWhatsappNumber} aria-describedby="message-handoff message-status">{copy.submitLabel} <span aria-hidden="true">↗</span></button></div>
-    <p id="message-status" class="field-help field--wide" data-message-status role="status" aria-live="polite">{verifiedWhatsappNumber ? 'Anda akan berpindah ke layanan WhatsApp.' : 'Lanjut ke WhatsApp belum tersedia. Gunakan Pratinjau Pesan untuk meninjau isian Anda.'}</p>
+    <div class="form-actions field--wide"><button class="button button--secondary" type="button" data-message-preview>{copy.previewLabel}</button><button class="button" type="submit" disabled={!whatsappNumber} aria-describedby="message-handoff message-status">{copy.submitLabel} <span aria-hidden="true">↗</span></button></div>
+    <p id="message-status" class="field-help field--wide" data-message-status role="status" aria-live="polite">{whatsappNumber ? 'Anda akan berpindah ke layanan WhatsApp.' : 'Lanjut ke WhatsApp belum tersedia. Gunakan Pratinjau Pesan untuk meninjau isian Anda.'}</p>
     <div class="message-preview field--wide" data-message-output hidden><h3>Pratinjau pesan</h3><p class="field-help">Pesan ini belum dikirim.</p><pre data-message-text></pre></div>
   </form>
   {contexts.length > 0 && <div hidden data-message-contexts>{contexts.map((context) => <span data-kind={context.kind} data-title={context.title} data-id={context.id} data-path={context.path} data-availability={context.availability}></span>)}</div>}

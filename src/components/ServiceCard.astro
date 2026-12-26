@@ -11,7 +11,7 @@ const visible = published || isDemo || Boolean(overview && data.showOverview && 
 const cover = data.coverImage?.permissionConfirmed ? data.coverImage : undefined;
 ---
 {visible && <article class="service-card" id={overview === 'catalog' ? data.slug : undefined}>
-  {cover && <div class="service-cover"><ContentImage src={cover.src} alt={cover.alt} kind={cover.kind} caption={cover.caption} credit={cover.credit} ratio="3 / 2" sizes="(min-width: 1024px) 30vw, (min-width: 768px) 46vw, 92vw" /></div>}
+  {cover && <div class="service-cover"><ContentImage src={cover.src} alt={cover.alt} kind={cover.kind} caption={cover.caption} credit={cover.credit} ratio="1 / 1" sizes="(min-width: 1024px) 30vw, (min-width: 768px) 46vw, 92vw" /></div>}
   <div class="service-body">
   {isDemo && <span class="demo-label">DEMO · Pratinjau desain</span>}
   {!cover && <ServiceIcon category={data.category} />}

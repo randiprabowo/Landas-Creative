@@ -92,7 +92,7 @@ src/
   components/                # Kartu, PropertyCatalog, Gallery, MessageForm, navigasi/fallback
     details/                 # Template isi detail layanan/properti/proyek
   content/
-    services/*.md            # Lima layanan draft
+    services/*.md            # Enam layanan draft dengan ikhtisar yang dapat ditampilkan
     properties.json          # Koleksi properti kosong []
     projects.json            # Koleksi proyek kosong []
   data/
@@ -153,14 +153,14 @@ package-lock.json
 
 Acuan tetap [PRD](docs/PRD_Landas_Creative.md) dan [DESIGN](docs/DESIGN_Landas_Creative.md). Keduanya tidak diubah oleh implementasi ini.
 
-- Lima layanan tetap **draft**, hanya dari kategori/informasi pada PRD. Harga referensi belum dimasukkan sebagai harga aktif. Properti/proyek produksi sengaja kosong. Data DEMO hanya ada di `src/dev` dan tidak ikut hasil produksi.
+- Enam layanan tetap **draft** untuk halaman detail; ikhtisarnya dapat ditampilkan. Harga referensi belum aktif. Properti/proyek produksi sengaja kosong. Data DEMO hanya ada di `src/dev` dan tidak ikut hasil produksi.
 - ID layanan berasal dari nama berkas Markdown. ID properti/proyek nantinya wajib diisi sebagai field `id` unik dalam setiap objek JSON. Slug disimpan terpisah; jangan mengganti ID yang sudah direferensikan.
 - Tanggal berupa string ISO 8601 dengan zona waktu, misalnya `2026-11-14T00:00:00+07:00`. Angka harga/luas tidak diformat sebagai teks.
 - Untuk semua daftar/rute publik, gunakan `getPublishedEntries()` atau `getPublishedContent()`; jangan mengakses koleksi mentah untuk daftar atau `getStaticPaths`. Helper memeriksa slug duplikat (termasuk draft), referensi silang, dan body published. Parser JSON juga menolak ID duplikat sebelum loader.
 - Schema memeriksa ringkasan/gambar berizin saat published, tanggal, angka positif, enum, caption proyek, lingkup/proses, serta persetujuan harga. Harga rupiah berupa integer positif yang aman. Lokasi/peran pemasaran/luas divalidasi untuk ketiga tipe properti. Schema dipisahkan dari loader agar aturan yang sama dapat diuji; pengisian bisnis tetap menunggu persetujuan.
 - Field gambar memakai `src` relatif terhadap berkas konten menuju aset lokal, `alt`, `caption` opsional (wajib untuk proyek published), `kind`, dan `permissionConfirmed`. Gunakan jenis `visualisasi-3d` untuk render; label visualnya dibuat pada tahap galeri/kartu. Denah opsional juga memerlukan izin.
-- `src/data/site.json` menyimpan nomor referensi dengan `whatsappConfirmed: false`. `verifiedWhatsappNumber` bernilai `null` sampai dikonfirmasi; fondasi tidak menghasilkan tautan WhatsApp aktif.
-- Alamat, wilayah layanan, email, media sosial, dan domain tetap kosong sampai data resmi tersedia. Isi hanya fakta yang disetujui; field opsional yang tidak kosong dianggap sudah disetujui pemilik.
+- `src/data/site.json` menyimpan nomor WhatsApp admin yang telah disetujui untuk aktivasi, email, alamat kantor, dan Instagram. Uji alih WhatsApp pada perangkat sebelum rilis.
+- Wilayah layanan dan domain tetap kosong sampai data resmi tersedia. Isi hanya fakta yang disetujui; field opsional yang tidak kosong dianggap sudah disetujui pemilik.
 - Nama perusahaan pada header adalah teks, bukan gambar ulang logo LNDS. Logo JPEG asli tampil utuh di footer. Header final menunggu logo transparan/SVG resmi; system font dipakai sesuai fallback DESIGN. Hero memakai ilustrasi SVG berlabel sampai foto asli berizin diisi pada konfigurasi.
 
 Navigasi katalog dan Tentang menuju halaman masing-masing. Hero/konsultasi membuka `/kontak#pesan`, kemitraan `/kemitraan`, dan footer menyediakan privasi. Detail item mempersiapkan referensi hanya dari konten published. Form menampilkan pratinjau; Lanjut ke WhatsApp hanya aktif bila nomor resmi terkonfirmasi. Isian tidak disimpan atau dikirim ke server. Properti terjual hanya menawarkan pencarian alternatif, tanpa pemesanan/survei.
@@ -171,6 +171,6 @@ Menu mobile tetap menampilkan navigasi tanpa JavaScript. Daftar properti publish
 
 Website memakai `noindex, nofollow`, robots `Disallow: /`, serta sitemap kosong selama domain/indexing belum disetujui. `siteUrl` dalam `src/data/site.json` mengatur `site` Astro; hanya origin HTTPS tanpa path/query. Setelah persetujuan domain dan indexing, konfigurasi yang sama membangun canonical, URL Open Graph, schema Organization/Breadcrumb, robots, serta sitemap URL published. 404/DEMO tetap dikecualikan. Jangan mengedit hasil dist/robots secara manual atau mengaktifkan flag sebelum diinstruksikan. Noindex bukan kontrol akses; jangan memasukkan data rahasia ke konten statis.
 
-Analytics belum dipasang. Target SEO serta pengukuran katalog terisi dan satu detail nyata menunggu domain, konten, dan aset final. Uji alih WhatsApp menunggu konfirmasi nomor. Zoom native, pembaca layar dan perangkat fisik juga perlu ditinjau. CMS adalah perluasan setelah MVP dan hanya dipakai pengelola.
+Analytics belum dipasang. Target SEO serta pengukuran katalog terisi dan satu detail nyata menunggu domain, konten, dan aset final. Uji alih WhatsApp pada HP/desktop, zoom native, pembaca layar dan perangkat fisik juga perlu ditinjau. CMS adalah perluasan setelah MVP dan hanya dipakai pengelola.
 
 Konten yang berubah melalui validasi, pratinjau, konfirmasi bisnis, build, lalu upload manual oleh pemilik. Git lokal telah diinisialisasi untuk CMS. Simpan cadangan sumber dan catatan persetujuan rilis. Prosedur snapshot dan rollback tersedia di [panduan deployment](docs/DEPLOYMENT_GUIDE.md).

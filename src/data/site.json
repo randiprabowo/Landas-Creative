@@ -2,12 +2,14 @@
   "brandName": "Landas Creative",
   "tagline": "Foundations & Growth",
   "logo": "src/assets/brand/logo-lnds.png",
-  "whatsappNumber": "6287851996059",
-  "whatsappConfirmed": false,
-  "email": null,
-  "publicAddress": null,
+  "whatsappNumber": "6283181878808",
+  "whatsappConfirmed": true,
+  "email": "creativelandas@gmail.com",
+  "publicAddress": "Jalan Moh Ali, Perumahan Assyifa 1, Natar, Lampung Selatan",
   "serviceAreas": [],
-  "socialLinks": [],
+  "socialLinks": [
+    { "label": "Instagram: @Landas_creative_lampung", "url": "https://www.instagram.com/Landas_creative_lampung/" }
+  ],
   "siteUrl": null,
   "indexingEnabled": false,
   "defaultSeo": {

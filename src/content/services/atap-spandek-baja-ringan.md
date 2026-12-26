@@ -5,15 +5,9 @@ publishStatus: draft
 showOverview: true
 coverImage:
   src: ../../assets/photos/ilustrasi-atap.webp
-  alt: Rangka baja di bawah penutup atap bangunan
-  caption: Struktur atap · Foto ilustrasi
+  alt: Ilustrasi penutup atap hijau dan rangka baja ringan
   kind: ilustrasi
   permissionConfirmed: true
-  credit:
-    label: 'Declan Sun'
-    source: 'https://unsplash.com/photos/steel-beams-of-an-industrial-buildings-roof-Jfr7YZWcyVY'
-    license: 'Unsplash License'
-    licenseUrl: 'https://unsplash.com/license'
 featured: false
 createdAt: '2026-11-14T00:00:00+07:00'
 updatedAt: '2026-12-06T00:00:00+07:00'

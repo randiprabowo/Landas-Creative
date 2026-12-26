@@ -17,7 +17,7 @@ Versi workspace 6 Desember 2026 memuat pembaruan proposal dan sudah melalui QA l
 ## Data dan instruksi pemilik
 
 - [ ] Domain resmi, target hosting, pemilik akun, serta biaya bila ada sudah ditetapkan sesuai instruksi.
-- [ ] Kanal WhatsApp dikonfirmasi dan aktivasi diinstruksikan; nomor referensi belum dianggap final.
+- [x] WhatsApp admin dikonfirmasi dan aktivasi diinstruksikan; uji alih pada perangkat tetap diperlukan.
 - [ ] Area layanan/alamat bila ditampilkan benar. Email, media sosial, visi/misi boleh tetap kosong bila belum tersedia.
 - [x] Lengkapi ikhtisar, lingkup, langkah kerja, dan foto ilustrasi berlisensi untuk enam layanan.
 - [ ] Konfirmasi publikasi rute detail layanan.
