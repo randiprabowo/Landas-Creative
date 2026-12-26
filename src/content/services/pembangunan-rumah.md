@@ -2,10 +2,10 @@
 title: 'Pembangunan Rumah'
 slug: 'pembangunan-rumah'
 publishStatus: 'published'
-featured: false
+featured: true
 summary: 'Perencanaan dan pembangunan rumah tinggal pribadi, unit komersial, dan rumah subsidi sesuai lingkup proyek.'
 createdAt: '2026-11-14T00:00:00+07:00'
-updatedAt: '2026-12-26T17:58:03Z'
+updatedAt: '2026-12-26T17:58:27Z'
 category: 'pembangunan-rumah'
 showOverview: true
 scope:
