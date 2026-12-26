@@ -1,37 +1,38 @@
 ---
-slug: pembangunan-rumah
-title: Pembangunan Rumah
-publishStatus: draft
-showOverview: true
-coverImage:
-  src: ../../assets/photos/ilustrasi-pembangunan-rumah.webp
-  alt: Ilustrasi rumah dalam pembangunan dengan gambar rencana dan peralatan kerja
-  kind: ilustrasi
-  permissionConfirmed: true
+title: 'Pembangunan Rumah'
+slug: 'pembangunan-rumah'
+publishStatus: 'published'
 featured: false
+summary: 'Perencanaan dan pembangunan rumah tinggal pribadi, unit komersial, dan rumah subsidi sesuai lingkup proyek.'
 createdAt: '2026-11-14T00:00:00+07:00'
-updatedAt: '2026-12-06T00:00:00+07:00'
-category: pembangunan-rumah
-summary: Perencanaan dan pembangunan rumah tinggal pribadi, unit komersial, dan rumah subsidi sesuai lingkup proyek.
+updatedAt: '2026-12-26T17:58:03Z'
+category: 'pembangunan-rumah'
+showOverview: true
 scope:
-  - Rumah tinggal pribadi, termasuk rumah tumbuh atau pembangunan sesuai rancangan.
-  - Rumah komersial, dengan pembahasan target pembeli, spesifikasi unit, dan kesiapan pemasaran.
-  - Rumah subsidi, dengan pemeriksaan rencana tapak, utilitas, dan ketentuan program.
+  - 'Rumah tinggal pribadi, termasuk rumah tumbuh atau pembangunan sesuai rancangan.'
+  - 'Rumah komersial, dengan pembahasan target pembeli, spesifikasi unit, dan kesiapan pemasaran.'
+  - 'Rumah subsidi, dengan pemeriksaan rencana tapak, utilitas, dan ketentuan program.'
 exclusions:
-  - Kelayakan program subsidi, spesifikasi, harga, dan persyaratan pembiayaan diverifikasi untuk tiap proyek.
-  - Persetujuan pembiayaan, perizinan, dan subsidi ditentukan oleh lembaga atau instansi berwenang.
+  - 'Kelayakan program subsidi, spesifikasi, harga, dan persyaratan pembiayaan diverifikasi untuk tiap proyek.'
+  - 'Persetujuan pembiayaan, perizinan, dan subsidi ditentukan oleh lembaga atau instansi berwenang.'
 steps:
-  - Konsultasi dan penentuan kebutuhan ruang, target waktu, dan anggaran.
-  - Survei batas lahan, akses kerja, kontur, drainase, dan utilitas.
-  - Susun konsep desain, kebutuhan struktur, instalasi, dan spesifikasi awal.
-  - Susun RAB, perkiraan jadwal, dan pengecualian biaya.
-  - Tinjau dokumen lahan dan perizinan yang relevan untuk lokasi.
-  - Sepakati kontrak, pembagian tanggung jawab, dan mobilisasi.
-  - Kerjakan konstruksi dari persiapan sampai finishing sesuai kontrak.
-  - Periksa mutu, dokumentasikan progres, dan setujui perubahan secara tertulis.
-  - Periksa fungsi hasil pekerjaan dan selesaikan daftar perbaikan.
-  - Serahkan hasil, dokumen yang disepakati, dan ketentuan pemeliharaan tertulis.
-priceNote: Penawaran mengikuti RAB berdasarkan gambar, spesifikasi, jumlah unit, dan kondisi proyek.
+  - 'Konsultasi dan penentuan kebutuhan ruang, target waktu, dan anggaran.'
+  - 'Survei batas lahan, akses kerja, kontur, drainase, dan utilitas.'
+  - 'Susun konsep desain, kebutuhan struktur, instalasi, dan spesifikasi awal.'
+  - 'Susun RAB, perkiraan jadwal, dan pengecualian biaya.'
+  - 'Tinjau dokumen lahan dan perizinan yang relevan untuk lokasi.'
+  - 'Sepakati kontrak, pembagian tanggung jawab, dan mobilisasi.'
+  - 'Kerjakan konstruksi dari persiapan sampai finishing sesuai kontrak.'
+  - 'Periksa mutu, dokumentasikan progres, dan setujui perubahan secara tertulis.'
+  - 'Periksa fungsi hasil pekerjaan dan selesaikan daftar perbaikan.'
+  - 'Serahkan hasil, dokumen yang disepakati, dan ketentuan pemeliharaan tertulis.'
+coverImage:
+  src: '../../assets/photos/ilustrasi-pembangunan-rumah.webp'
+  alt: 'Ilustrasi rumah dalam pembangunan dengan gambar rencana dan peralatan kerja'
+  kind: 'ilustrasi'
+  permissionConfirmed: true
+priceNote: 'Penawaran mengikuti RAB berdasarkan gambar, spesifikasi, jumlah unit, dan kondisi proyek.'
+priceConfirmed: true
 ---
 
 Kami membantu merencanakan kebutuhan ruang, spesifikasi, anggaran, dan tahapan pekerjaan sampai serah terima. Urutan kerja menyesuaikan kondisi lahan, skala proyek, dan kontrak.
