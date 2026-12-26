@@ -2,10 +2,10 @@
 title: 'Desain 3D Rumah'
 slug: 'desain-3d'
 publishStatus: 'published'
-featured: false
+featured: true
 summary: 'Visualisasi tiga dimensi rumah satu lantai untuk membahas tampilan hunian sebelum dibangun.'
 createdAt: '2026-11-14T00:00:00+07:00'
-updatedAt: '2026-12-26T17:54:20Z'
+updatedAt: '2026-12-26T17:55:29Z'
 category: 'desain-3d'
 showOverview: true
 scope:
